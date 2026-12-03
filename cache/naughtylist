@@ -1,0 +1,8622 @@
+{
+	"$schema": "https://raw.githubusercontent.com/PazerOP/tf2_bot_detector/master/schemas/v3/playerlist.schema.json",
+	"file_info": {
+		"authors": [
+			"H0xton1337"
+		],
+		"description": "Cheaters",
+		"title": "naughtylist",
+		"update_url": "https://raw.githubusercontent.com/H0xton1337/naughtylist-/main/playerlist.naughtylist.json"
+	},
+
+
+	"players": [
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)rosegold",
+				"time": 1711576899
+			},
+			"steamid": "[U:1:3622133]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "VACated",
+				"time": 1704467029
+			},
+			"steamid": "[U:1:4198865]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "easygame",
+				"time": 1691286495
+			},
+			"steamid": "[U:1:9094832]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Zippy",
+				"time": 1690251137
+			},
+			"steamid": "[U:1:10652121]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Shenti",
+				"time": 1684792421
+			},
+			"steamid": "[U:1:11357664]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "imortalhalo",
+				"time": 1705795160
+			},
+			"steamid": "[U:1:19952182]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "02",
+				"time": 1705618738
+			},
+			"steamid": "[U:1:21210611]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Video Nasty",
+				"time": 1704748150
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"salt? nigger you're spawncamping lol\""
+			],
+			"steamid": "[U:1:24864785]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "AnimSDK",
+				"time": 1705795160
+			},
+			"steamid": "[U:1:27287261]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Hax1337",
+				"time": 1694390779
+			},
+			"steamid": "[U:1:32035746]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Green Bandit",
+				"time": 1705795160
+			},
+			"steamid": "[U:1:36705334]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Kowi",
+				"time": 1693934194
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"Kys fucking nigger\""
+			],
+			"steamid": "[U:1:45607007]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@brazilianlord",
+				"time": 1713101175
+			},
+			"steamid": "[U:1:47731124]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "killing",
+				"time": 1681137213
+			},
+			"steamid": "[U:1:55182919]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Sardinha",
+				"time": 1696250298
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"let then cap niggers for minigame\""
+			],
+			"steamid": "[U:1:60648946]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "TC Celreo \u26bd\ufe0f Col U",
+				"time": 1703462244
+			},
+			"steamid": "[U:1:65445993]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "www.youtube.com/@Sanses64",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:77295734]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Iono",
+				"time": 1705530507
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"are niggers human or just some sort of lesser monkey?\""
+			],
+			"steamid": "[U:1:78472381]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Fabiondo (guts)",
+				"time": 1692398412
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:80531702]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Crab",
+				"time": 1681084667
+			},
+			"steamid": "[U:1:84051363]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "MILK",
+				"time": 1690804666
+			},
+			"steamid": "[U:1:85857249]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "shrek sex",
+				"time": 1697824002
+			},
+			"steamid": "[U:1:86120814]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "bartvanm",
+				"time": 1705616811
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"hoxton = nigger\""
+			],
+			"steamid": "[U:1:88287948]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "beri frajeri",
+				"time": 1713103330
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"kick that nigger\""
+			],
+			"steamid": "[U:1:92523795]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Grumble",
+				"time": 1689724616
+			},
+			"steamid": "[U:1:93614362]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "76561198055299224",
+				"time": 1705350543
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"stop watching anime you suck at the game stupid niggers\""
+			],
+			"steamid": "[U:1:95033496]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Teki",
+				"time": 1687644757
+			},
+			"steamid": "[U:1:95672352]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "shuffle",
+				"time": 1713543673
+			},
+			"steamid": "[U:1:304115265]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "guwno",
+				"time": 1709422804
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"niggers\"",
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:97625145]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "russians are subhumans",
+				"time": 1685727712
+			},
+			"steamid": "[U:1:99869690]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "96jaco96",
+				"time": 1696896442
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"NIGGER\""
+			],
+			"steamid": "[U:1:99959329]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Sasha Barboskin",
+				"time": 1713087114
+			},
+			"steamid": "[U:1:100427279]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u2706 FRAG MANIAC \u2706",
+				"time": 1712317688
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"worthless niggers on this team\""
+			],
+			"steamid": "[U:1:100433239]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "vex",
+				"time": 1705362038
+			},
+			"steamid": "[U:1:103683187]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@ScriptWonka",
+				"time": 1712392067
+			},
+			"steamid": "[U:1:106236052]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "myszbar",
+				"time": 1705793516
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"ghosty - nigger detected opinion rejected\""
+			],
+			"steamid": "[U:1:106255528]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "2K",
+				"time": 1705361947
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"NIGGER DOWN\"",
+				"[auto] automatically marked: Racist | reason: \"wdym nigger jew?\""
+			],
+			"steamid": "[U:1:108719212]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "santos",
+				"time": 1703862875
+			},
+			"steamid": "[U:1:111042589]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "yanderemelon",
+				"time": 1704671885
+			},
+			"steamid": "[U:1:115807883]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Kid",
+				"time": 1704129405
+			},
+			"steamid": "[U:1:120125815]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Walter Black",
+				"time": 1694216874
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"kys nigger\""
+			],
+			"steamid": "[U:1:121805810]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "HELP",
+				"time": 1692100241
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"cancer ultra trash can and dumb and trash and low iq and trash and perma suck balls and trash and ban and nigger and trash and \""
+			],
+			"steamid": "[U:1:123567100]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "kifer",
+				"time": 1694042297
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nto your fault my sign has 300% chance of krit against niggers\""
+			],
+			"steamid": "[U:1:131318082]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "StrangeBoyGamer",
+				"time": 1691507701
+			},
+			"steamid": "[U:1:135497245]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Kotaqu",
+				"time": 1691442843
+			},
+			"steamid": "[U:1:135992290]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "bomba",
+				"time": 1682704103
+			},
+			"steamid": "[U:1:136042488]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Lenny",
+				"time": 1684593357
+			},
+			"steamid": "[U:1:136365538]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "one$fourty",
+				"time": 1687724732
+			},
+			"steamid": "[U:1:136389092]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "MrRaycastle",
+				"time": 1682986400
+			},
+			"steamid": "[U:1:139061187]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Chica's magic rainbow",
+				"time": 1705795160
+			},
+			"steamid": "[U:1:139991687]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Nile",
+				"time": 1705348301
+			},
+			"steamid": "[U:1:140008812]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "DarveX",
+				"time": 1679323175
+			},
+			"steamid": "[U:1:141946980]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Short match competitive Nuke",
+				"time": 1694949382
+			},
+			"steamid": "[U:1:144492980]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Eluvar",
+				"time": 1692408567
+			},
+			"steamid": "[U:1:146031894]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Teddy Honest",
+				"time": 1691806527
+			},
+			"steamid": "[U:1:150767405]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "MayhemDeLuxe",
+				"time": 1705418056
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"you nigger monkey\""
+			],
+			"steamid": "[U:1:154032686]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DoesHotter",
+				"time": 1692489485
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: DoesHotter"
+			],
+			"steamid": "[U:1:154802301]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "thu4der",
+				"time": 1687820175
+			},
+			"steamid": "[U:1:155363247]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Sydney",
+				"time": 1694042000
+			},
+			"steamid": "[U:1:156032210]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "bort",
+				"time": 1682786621
+			},
+			"steamid": "[U:1:157160269]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "xpher.-",
+				"time": 1685823659
+			},
+			"steamid": "[U:1:157272312]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "SYNTAX ERROR",
+				"time": 1689694632
+			},
+			"steamid": "[U:1:164843126]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "\u2020Paran\u00f81d",
+				"time": 1689522216
+			},
+			"steamid": "[U:1:170581371]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "tonyhawkfan14",
+				"time": 1713558943
+			},
+			"steamid": "[U:1:165232587]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "piss gaming",
+				"time": 1687638227
+			},
+			"steamid": "[U:1:173065264]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Zeyrox72",
+				"time": 1709422487
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:174147517]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "hi ( with rizz )",
+				"time": 1703462234
+			},
+			"steamid": "[U:1:174307429]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u2720 Stained Soldier \u2720",
+				"time": 1705361955
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger jew?\""
+			],
+			"steamid": "[U:1:176711083]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "rinni.",
+				"time": 1692828921
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"gay niggers\""
+			],
+			"steamid": "[U:1:179555516]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "I beat white women",
+				"time": 1704228204
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"f1 niggers\""
+			],
+			"steamid": "[U:1:180872599]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "John BongRipper",
+				"time": 1712505971
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:181857532]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "f\u00fchrer",
+				"time": 1692712942
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger belle delphine simp\"",
+				"[auto] automatically marked: Racist | reason: \"ez niggers\""
+			],
+			"steamid": "[U:1:185128958]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "DEIVID",
+				"time": 1685839569
+			},
+			"steamid": "[U:1:189354435]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Zentias",
+				"time": 1691374149
+			},
+			"steamid": "[U:1:189905107]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Deavil",
+				"time": 1712680564
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"fucking niggers shitty ass team balance go kys\""
+			],
+			"steamid": "[U:1:191721513]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "ile",
+				"time": 1705696387
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"i mean niggers still a nigga\""
+			],
+			"steamid": "[U:1:194343120]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "tud_D",
+				"time": 1682909667
+			},
+			"steamid": "[U:1:195059713]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Stop",
+				"time": 1681054893
+			},
+			"steamid": "[U:1:199539790]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "DarkNinja2011",
+				"time": 1690762676
+			},
+			"steamid": "[U:1:199774888]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "sj600",
+				"time": 1705683110
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:200048783]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "lukasz",
+				"time": 1687550262
+			},
+			"steamid": "[U:1:206429852]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Bodhi's Pool Repair",
+				"time": 1704483655
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"fucking nigger scout\""
+			],
+			"steamid": "[U:1:226560545]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "mieszko",
+				"time": 1713105672
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:227744938]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "niros<3",
+				"time": 1713103262
+			},
+			"steamid": "[U:1:239918341]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Modern The 1st.",
+				"time": 1694298560
+			},
+			"steamid": "[U:1:240824965]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "strajhimnjae",
+				"time": 1691016092
+			},
+			"steamid": "[U:1:246018495]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u2764Jose\u2764",
+				"time": 1685888457
+			},
+			"steamid": "[U:1:256571296]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Sriko",
+				"time": 1690206954
+			},
+			"steamid": "[U:1:267810676]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Drifter",
+				"time": 1687708803
+			},
+			"steamid": "[U:1:273141488]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Retard",
+				"time": 1689719768
+			},
+			"steamid": "[U:1:276991152]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "for science",
+				"time": 1703460769
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"bro censors 'nigger' himself\"",
+				"[auto] automatically marked: Racist | reason: \"stupid nigger\"",
+				"[auto] automatically marked: Racist | reason: \"delfy is a piece of shit nigger\""
+			],
+			"steamid": "[U:1:282674054]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "g",
+				"time": 1692828740
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:290848112]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "forsty",
+				"time": 1713986499
+			},
+			"steamid": "[U:1:1589523020]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "charging",
+				"time": 1681055616
+			},
+			"steamid": "[U:1:293733016]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Marto",
+				"time": 1691287406
+			},
+			"steamid": "[U:1:295359774]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Lucky KiWi",
+				"time": 1684593338
+			},
+			"steamid": "[U:1:297341978]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "furniture112",
+				"time": 1687569975
+			},
+			"steamid": "[U:1:298573198]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "im blind",
+				"time": 1691246904
+			},
+			"steamid": "[U:1:300019451]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "asian waste of space",
+				"time": 1682704108
+			},
+			"steamid": "[U:1:300579593]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "world",
+				"time": 1681084651
+			},
+			"steamid": "[U:1:302236573]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "mint flavored glass dildo",
+				"time": 1680902588
+			},
+			"steamid": "[U:1:303124112]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Grizz",
+				"time": 1705698596
+			},
+			"steamid": "[U:1:315239771]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@ScriptWonka",
+				"time": 1709464370
+			},
+			"steamid": "[U:1:318381262]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "pcp gaming",
+				"time": 1691803736
+			},
+			"steamid": "[U:1:320989464]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Arizona iced out boys",
+				"time": 1682852220
+			},
+			"steamid": "[U:1:321870371]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "JUMBOCOCAINA",
+				"time": 1692217101
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"actually i won also pyro is a class for niggers\""
+			],
+			"steamid": "[U:1:322618799]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "SCADDY",
+				"time": 1706127350
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"fuckin russian sand nigger\"",
+				"[auto] automatically marked: Racist | reason: \"you play nigger\"",
+				"[auto] automatically marked: Racist | reason: \"demo nigger\""
+			],
+			"steamid": "[U:1:323112535]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Captain Gelender",
+				"time": 1690299935
+			},
+			"steamid": "[U:1:323597500]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "bskt",
+				"time": 1692409454
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"you just nigger\""
+			],
+			"steamid": "[U:1:326471766]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "The_Wanderer027",
+				"time": 1690475193
+			},
+			"steamid": "[U:1:331971494]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Dodogaga",
+				"time": 1695235137
+			},
+			"steamid": "[U:1:335298705]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Tupakki onefu",
+				"time": 1705495611
+			},
+			"steamid": "[U:1:337226973]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Dubioza",
+				"time": 1704579591
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger logic\"",
+				"[auto] automatically marked: Racist | reason: \"what save nigger bro \"",
+				"[auto] automatically marked: Racist | reason: \"i have a nigger in my garden \"",
+				"[auto] automatically marked: Racist | reason: \"21 niggers is called a niggery\"",
+				"[auto] automatically marked: Racist | reason: \"do you guys like niggers\""
+			],
+			"steamid": "[U:1:337245941]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Socialist_Gaddafi",
+				"time": 1690299942
+			},
+			"steamid": "[U:1:338588145]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Extra",
+				"time": 1681055107
+			},
+			"steamid": "[U:1:343987690]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ISD",
+				"time": 1692392416
+			},
+			"steamid": "[U:1:345110346]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "ustam \u00f6lm\u00fc\u015f ben Satan'\u0131m",
+				"time": 1682888712
+			},
+			"steamid": "[U:1:350593285]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "NOW OMEGAPOCALYPSE!",
+				"time": 1693941972
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:351898983]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "MGE Sir",
+				"time": 1685824414
+			},
+			"steamid": "[U:1:354563442]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "trendsetter",
+				"time": 1695492588
+			},
+			"steamid": "[U:1:354645969]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u0e05\u2022\u03c9\u2022\u0e05 The Silly :3c",
+				"time": 1694772524
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"that nigger play with critbucket tbh, typical tf2 \""
+			],
+			"steamid": "[U:1:357082878]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Dremuras",
+				"time": 1711294799
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:360490108]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u30b9\u30c6\u30a3\u30fc\u30f4\u30f3\u30fb\u30bb\u30ac\u30fc",
+				"time": 1684590851
+			},
+			"steamid": "[U:1:361734745]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0434\u0430\u0439 \u0432\u0430\u043a\u0443 \u043d\u0430\u0445\u0443\u0439",
+				"time": 1705519511
+			},
+			"steamid": "[U:1:369119815]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "20 Eyes",
+				"time": 1695497237
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"Nigger Lover Spotted.\""
+			],
+			"steamid": "[U:1:374364317]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Now",
+				"time": 1681053129
+			},
+			"steamid": "[U:1:375037976]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"exploiter"
+			],
+			"last_seen": {
+				"player_name": "my",
+				"time": 1681140387
+			},
+			"steamid": "[U:1:377074186]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "sound",
+				"time": 1681084665
+			},
+			"steamid": "[U:1:380211308]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u041f\u0438\u0432\u043e \u0422\u0435\u0442\u0435\u0440\u0456\u0432 \u0445\u043c\u0456",
+				"time": 1690206919
+			},
+			"steamid": "[U:1:381477244]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "S1l0n",
+				"time": 1703775025
+			},
+			"steamid": "[U:1:381535082]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DevMegaBlack",
+				"time": 1713815499
+			},
+			"steamid": "[U:1:1212410679]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "wikipedia39hatless",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:396572799]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "clipbot",
+				"time": 1684792341
+			},
+			"steamid": "[U:1:398872956]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "mr. Shekelberg",
+				"time": 1684690536
+			},
+			"steamid": "[U:1:401017050]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "daniel",
+				"time": 1679138314
+			},
+			"steamid": "[U:1:406582206]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Bloodfeast",
+				"time": 1695497273
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"Kill All Niggers.\"",
+				"[auto] automatically marked: Racist | reason: \"Fuck Niggers ( \u0361\u00b0 \u035c\u0296 \u0361\u00b0)\"",
+				"[auto] automatically marked: Racist | reason: \"Shut Up Nigger.\""
+			],
+			"steamid": "[U:1:408997282]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "molotov",
+				"time": 1682967081
+			},
+			"steamid": "[U:1:417695302]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "actual pedophile",
+				"time": 1705616785
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"hoxton = nigger\""
+			],
+			"steamid": "[U:1:427550397]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "pyro exterminator",
+				"time": 1691246905
+			},
+			"steamid": "[U:1:432968069]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Lunatic",
+				"time": 1695113990
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"love you nigger\"",
+				"[auto] automatically marked: Racist | reason: \"nigger kys\""
+			],
+			"steamid": "[U:1:440363496]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Awolf159",
+				"time": 1682913554
+			},
+			"steamid": "[U:1:440535091]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "76561198403774457",
+				"time": 1687698673
+			},
+			"steamid": "[U:1:443508729]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "killer",
+				"time": 1681137853
+			},
+			"steamid": "[U:1:447226142]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Black Swordsman?",
+				"time": 1695376882
+			},
+			"steamid": "[U:1:454286922]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "j\u00f6rm",
+				"time": 1682967081
+			},
+			"steamid": "[U:1:454866869]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "pootis",
+				"time": 1680964013
+			},
+			"steamid": "[U:1:455853371]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Dark Prince",
+				"time": 1695497269
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"who hates niggers?\"",
+				"[auto] automatically marked: Racist | reason: \"yes kill all niggers\""
+			],
+			"steamid": "[U:1:456296636]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "professional money maker",
+				"time": 1691353640
+			},
+			"steamid": "[U:1:457573311]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Lana",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:465135494]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "some retarded f2p",
+				"time": 1710586593
+			},
+			"steamid": "[U:1:465170595]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Two",
+				"time": 1681061234
+			},
+			"steamid": "[U:1:479724209]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "FREATZY",
+				"time": 1687565008
+			},
+			"steamid": "[U:1:487657611]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "KWASI",
+				"time": 1684595695
+			},
+			"steamid": "[U:1:490030688]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Kreplito Papito",
+				"time": 1705794048
+			},
+			"steamid": "[U:1:839317390]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "\u02e2\u00b9",
+				"time": 1694712760
+			},
+			"steamid": "[U:1:839363979]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Michael is cool",
+				"time": 1684598099
+			},
+			"steamid": "[U:1:843345340]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "GOTTARUN",
+				"time": 1705341791
+			},
+			"steamid": "[U:1:853004283]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "crack cocaine",
+				"time": 1703260262
+			},
+			"steamid": "[U:1:861620521]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "jorntrinivie",
+				"time": 1680909322
+			},
+			"steamid": "[U:1:865774087]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Also",
+				"time": 1680809445
+			},
+			"steamid": "[U:1:871343207]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Arabia",
+				"time": 1685726186
+			},
+			"steamid": "[U:1:873946541]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "dx",
+				"time": 1704558131
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"NIGGER\""
+			],
+			"steamid": "[U:1:875450152]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Blestop",
+				"time": 1690473040
+			},
+			"steamid": "[U:1:877486560]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "SA T\u00dcRK VAR MI",
+				"time": 1682890634
+			},
+			"steamid": "[U:1:883702415]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "GreyGibusDude",
+				"time": 1697825023
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:884514214]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "j30rg3 fr01d (robo etika 2.0)",
+				"time": 1691804518
+			},
+			"steamid": "[U:1:890504902]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Xenoquan {HVH GOD}",
+				"time": 1691507701
+			},
+			"steamid": "[U:1:898537882]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "TPNgaming",
+				"time": 1684593328
+			},
+			"steamid": "[U:1:900141226]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Tomato",
+				"time": 1692221568
+			},
+			"steamid": "[U:1:914371950]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Hyperborean Space Stoner",
+				"time": 1712392067
+			},
+			"steamid": "[U:1:914826839]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Warden ---[:::::::::::::>",
+				"time": 1693938034
+			},
+			"steamid": "[U:1:919489722]"
+		},
+		{
+			"attributes": [
+				"exploiter"
+			],
+			"last_seen": {
+				"player_name": "Mge Brother",
+				"time": 1705012649
+			},
+			"steamid": "[U:1:927128820]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "YAYOFLOWEY",
+				"time": 1705361691
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"he is not macedonian, he is a dumb nigger\"",
+				"[auto] automatically marked: Racist | reason: \"kick gay nigger\""
+			],
+			"steamid": "[U:1:933281528]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DevianT",
+				"time": 1687820970
+			},
+			"steamid": "[U:1:946316328]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "HARAMBE",
+				"time": 1689945244
+			},
+			"steamid": "[U:1:948685834]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Tens1te",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:960485547]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mistah White",
+				"time": 1680818499
+			},
+			"steamid": "[U:1:966020398]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u265bTF2 Jypa\u265b",
+				"time": 1697676202
+			},
+			"steamid": "[U:1:972932959]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kristian",
+				"time": 1689400815
+			},
+			"steamid": "[U:1:993725954]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "TouBonus (Not spy, fair)",
+				"time": 1705518256
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:999524823]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "twink",
+				"time": 1690938531
+			},
+			"steamid": "[U:1:1000962716]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "3exposable88",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1004935886]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "survivor8curler",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1004976025]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "unmasked29",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1005025364]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "obsessiveearwig92",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1006251212]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Schizophrenia gaming",
+				"time": 1692392466
+			},
+			"steamid": "[U:1:1014100829]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "GG EZ mom fuck",
+				"time": 1689798694
+			},
+			"steamid": "[U:1:1025774846]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "silly cati",
+				"time": 1685800029
+			},
+			"steamid": "[U:1:1029564628]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "stay",
+				"time": 1681133285
+			},
+			"steamid": "[U:1:1030595482]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Teriyaki",
+				"time": 1690714392
+			},
+			"steamid": "[U:1:1041458410]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "lala67",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1041568141]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Bloodthirsty",
+				"time": 1691684008
+			},
+			"steamid": "[U:1:1042214478]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "0eggshellsnowflake",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1042724683]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ryougii",
+				"time": 1682704120
+			},
+			"steamid": "[U:1:1043207329]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u041a\u0430\u043c\u0431\u043e\u043b\u044c\u0447\u0438\u043a",
+				"time": 1690209668
+			},
+			"steamid": "[U:1:1044230703]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Marv Rowed Oath",
+				"time": 1712765502
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger down\"",
+				"[auto] automatically marked: Racist | reason: \"because your pyro is a nigger\""
+			],
+			"steamid": "[U:1:1045115432]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "52violinmany",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1046465733]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Jarl Balgruuf",
+				"time": 1678658757
+			},
+			"steamid": "[U:1:1048388265]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mario TF2EASY.com",
+				"time": 1692711821
+			},
+			"steamid": "[U:1:1049861641]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Perona <3 (TF2 Signs Enjoyer)",
+				"time": 1712424264
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"niggers\""
+			],
+			"steamid": "[U:1:1050101547]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "faszsz\u0151r massz\u0151r",
+				"time": 1684773749
+			},
+			"steamid": "[U:1:1052776673]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1712313309
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"why\""
+			],
+			"steamid": "[U:1:1053342811]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Torpedo",
+				"time": 1712765630
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"kill yourself nigger\"",
+				"[auto] automatically marked: Racist | reason: \"bruh nigger\"",
+				"[auto] automatically marked: Racist | reason: \"because u r niggers who escaped from cotton field\"",
+				"[auto] automatically marked: Racist | reason: \"and no one likes niggers that escaped from their workplace\"",
+				"[auto] automatically marked: Racist | reason: \"kill that nigger\""
+			],
+			"steamid": "[U:1:1053926140]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Those little fucking rabbits",
+				"time": 1709423588
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"i hate these nigger bots and cheaters\""
+			],
+			"steamid": "[U:1:1054202045]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "jaksina cura",
+				"time": 1696338065
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"GG NIGGER\""
+			],
+			"steamid": "[U:1:1054529734]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "96enticingriveter",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1056442932]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "idk what im doing",
+				"time": 1692481161
+			},
+			"steamid": "[U:1:1059559344]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Flashy",
+				"time": 1690474112
+			},
+			"steamid": "[U:1:1060284958]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "People",
+				"time": 1696161468
+			},
+			"steamid": "[U:1:1060313467]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "rina.palenkova2008@mail.ru",
+				"time": 1682850009
+			},
+			"steamid": "[U:1:1066829744]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "a-pihp gaming",
+				"time": 1691803291
+			},
+			"steamid": "[U:1:1070458218]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "unstable nuclear reactor",
+				"time": 1696339212
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"niggers\"",
+				"[auto] automatically marked: Racist | reason: \"gg niggers\""
+			],
+			"steamid": "[U:1:1072418306]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Bacon_And_Eggs",
+				"time": 1696336110
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"KYS YOU FUCKING NIGGER\""
+			],
+			"steamid": "[U:1:1075905399]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "sourceworld",
+				"time": 1713091806
+			},
+			"steamid": "[U:1:1080914541]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "CyreZz",
+				"time": 1685896614
+			},
+			"steamid": "[U:1:1081448538]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 4 =}",
+				"time": 1711575877
+			},
+			"steamid": "[U:1:1084234552]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "\u534d\u89e3",
+				"time": 1711309107
+			},
+			"steamid": "[U:1:1086758174]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u6bdb\u6cfd\u4e1c",
+				"time": 1690300155
+			},
+			"steamid": "[U:1:1097195639]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "warrior\u043d\u044b\u0439 \u043f\u043e\u0434\u043b\u0435c",
+				"time": 1682968199
+			},
+			"steamid": "[U:1:1097803665]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Life Ruined",
+				"time": 1685715267
+			},
+			"steamid": "[U:1:1098297405]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "acetone90",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1098487045]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "11111",
+				"time": 1694042000
+			},
+			"steamid": "[U:1:1099033223]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "T95/FV4201",
+				"time": 1687661056
+			},
+			"steamid": "[U:1:1102265678]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Dominic Toretto",
+				"time": 1687611741
+			},
+			"steamid": "[U:1:1105234271]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Kensuke1304",
+				"time": 1689797711
+			},
+			"steamid": "[U:1:1108840977]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "zphr",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:1111438860]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u2663\u20a6eQ\u2663",
+				"time": 1690206927
+			},
+			"steamid": "[U:1:1114114502]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ToadOnCrack",
+				"time": 1703862875
+			},
+			"steamid": "[U:1:1119065647]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Sir Miind",
+				"time": 1703861041
+			},
+			"steamid": "[U:1:1119113932]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "DuckSyndrome",
+				"time": 1694606452
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"NIGGER\""
+			],
+			"steamid": "[U:1:1120813225]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Nera",
+				"time": 1690103871
+			},
+			"steamid": "[U:1:1122226424]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "shields",
+				"time": 1678658757
+			},
+			"steamid": "[U:1:1125186955]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u7267\u5e2b",
+				"time": 1692389479
+			},
+			"steamid": "[U:1:1129628113]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "SonR3bel",
+				"time": 1705531518
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"gx2 is a nigger\""
+			],
+			"steamid": "[U:1:1132249335]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "SentryBuster",
+				"time": 1678567630
+			},
+			"steamid": "[U:1:1137305349]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "David's Sling",
+				"time": 1690749387
+			},
+			"steamid": "[U:1:1139711157]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Fangus",
+				"time": 1685825611
+			},
+			"steamid": "[U:1:1140526678]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "totobolakapia",
+				"time": 1694606807
+			},
+			"steamid": "[U:1:1140534171]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "blacktranslivesmatter",
+				"time": 1692389329
+			},
+			"steamid": "[U:1:1141467347]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "elmexx04",
+				"time": 1689409223
+			},
+			"steamid": "[U:1:1142910336]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Shit",
+				"time": 1690997042
+			},
+			"steamid": "[U:1:1142940891]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Elfi",
+				"time": 1692553329
+			},
+			"steamid": "[U:1:1147794661]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Vamp (Spooky Edition)",
+				"time": 1697761420
+			},
+			"steamid": "[U:1:1151484145]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "because maybe !? ^_^",
+				"time": 1678567630
+			},
+			"steamid": "[U:1:1154375876]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Richard Milhous Nixon",
+				"time": 1678820050
+			},
+			"steamid": "[U:1:1161366018]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "arda",
+				"time": 1691450489
+			},
+			"steamid": "[U:1:1161761231]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Xenos",
+				"time": 1682860603
+			},
+			"steamid": "[U:1:1163968214]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "TURKS ARE THE BEST",
+				"time": 1704671198
+			},
+			"steamid": "[U:1:1166633382]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Where did that come from?",
+				"time": 1704558134
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger\""
+			],
+			"steamid": "[U:1:1174654124]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "chinchompa",
+				"time": 1682704106
+			},
+			"steamid": "[U:1:1175735511]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "I< '/ $",
+				"time": 1690720316
+			},
+			"steamid": "[U:1:1176069330]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Screymi\u1d49\u02e2[ops]",
+				"time": 1685725399
+			},
+			"steamid": "[U:1:1176436266]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1704668358
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1178505053]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Kathrirne",
+				"time": 1685887306
+			},
+			"steamid": "[U:1:1182428812]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0427\u0412\u041a \u0412\u0410\u0413\u041d\u0415\u0420",
+				"time": 1684661316
+			},
+			"steamid": "[U:1:1183047988]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "the number 10 in question",
+				"time": 1704558495
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"I HATE NIGGERS\"",
+				"[auto] automatically marked: Racist | reason: \"Yea yea shut up nigger\""
+			],
+			"steamid": "[U:1:1185654255]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "63surgingshady",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1186310103]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Dancing_Fairy07",
+				"time": 1682851197
+			},
+			"steamid": "[U:1:1186873249]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "schizophrenic powerlifter",
+				"time": 1687553222
+			},
+			"steamid": "[U:1:1198144423]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Chamba es Chamba",
+				"time": 1712495018
+			},
+			"steamid": "[U:1:1201980359]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "KollDia",
+				"time": 1694127065
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"nigger?\"",
+				"[auto] automatically marked: Racist | reason: \"i hate niggers\""
+			],
+			"steamid": "[U:1:1202702211]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1705838413
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym"
+			],
+			"steamid": "[U:1:1203200671]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "FS-_-Screaming_Eagle",
+				"time": 1692490083
+			},
+			"steamid": "[U:1:1203340620]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Toxic Tryhard",
+				"time": 1681084903
+			},
+			"steamid": "[U:1:1204801216]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "33dfopkswdkoqjkw",
+				"time": 1690063918
+			},
+			"steamid": "[U:1:1206723293]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "The Worst Spy Main innovate.tf",
+				"time": 1705496308
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"I am not a \u25cc\u0e4ebot.\""
+			],
+			"steamid": "[U:1:1208638720]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kratos",
+				"time": 1687824230
+			},
+			"steamid": "[U:1:1218018929]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u2606 resi",
+				"time": 1678662129
+			},
+			"steamid": "[U:1:1219545465]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "supreme leader",
+				"time": 1692716791
+			},
+			"steamid": "[U:1:1219872944]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Green",
+				"time": 1690806076
+			},
+			"steamid": "[U:1:1222670685]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "strawberry milkshake.",
+				"time": 1711575862
+			},
+			"steamid": "[U:1:1228055025]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Luigi TF2EASY.COM",
+				"time": 1692711824
+			},
+			"steamid": "[U:1:1228822213]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mr. CleaN",
+				"time": 1690938568
+			},
+			"steamid": "[U:1:1229954180]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "boy kisser (faggot)",
+				"time": 1682704115
+			},
+			"steamid": "[U:1:1232852739]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Yamete",
+				"time": 1691525754
+			},
+			"steamid": "[U:1:1235121587]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "straightbabbler",
+				"time": 1687706742
+			},
+			"steamid": "[U:1:1235764392]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Kelpie",
+				"time": 1690418348
+			},
+			"steamid": "[U:1:1235877606]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "ogorodik",
+				"time": 1713086999
+			},
+			"steamid": "[U:1:1236890408]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "n//gger",
+				"time": 1713092293
+			},
+			"steamid": "[U:1:1239646363]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DoesHotter",
+				"time": 1692717751
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: DoesHotter"
+			],
+			"steamid": "[U:1:1241837888]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DoesHotter",
+				"time": 1692399707
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: DoesHotter"
+			],
+			"steamid": "[U:1:1241842953]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Silly guy",
+				"time": 1685800029
+			},
+			"steamid": "[U:1:1242786836]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "AUSTRALIAN SNIPER 17",
+				"time": 1712420888
+			},
+			"steamid": "[U:1:1245244630]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "hyperlaimons2",
+				"time": 1690714392
+			},
+			"steamid": "[U:1:1246285931]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Tren faggot",
+				"time": 1687652818
+			},
+			"steamid": "[U:1:1246702308]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Someone",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:1249380594]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": ":)",
+				"time": 1691879704
+			},
+			"steamid": "[U:1:1255141138]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1694767159
+			},
+			"steamid": "[U:1:1255273931]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e49MEGATRONIC",
+				"time": 1711563682
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"WHOEVER VOTES YES IS BLACK.\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"GREETINGS, FELLOW HUMANS!\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"WHAT IS A BOT?\"",
+				"[auto] automatically marked: Cheater | reason: \"YEA WHATEVER.\"",
+				"[auto] automatically marked: Cheater | reason: \"DUDE I'M FRIENDLY.\""
+			],
+			"steamid": "[U:1:1255278130]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1694077588
+			},
+			"steamid": "[U:1:1255297981]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGA (not a bot) TRONIC",
+				"time": 1694709718
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"FOLLOW ME ON X twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"RUN AWAY BOY\"",
+				"[auto] automatically marked: Cheater | reason: \"im not cheating\"",
+				"[auto] automatically marked: Cheater | reason: \"NOW OMEGAPOCALYPSE\""
+			],
+			"steamid": "[U:1:1255364742]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e4cMEGATRONIC",
+				"time": 1711648683
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\""
+			],
+			"steamid": "[U:1:1255365678]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4cOMEGATRONIC",
+				"time": 1711648683
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"AN UPDATE JUST DROPPED, RESTART YOUR GAME.\""
+			],
+			"steamid": "[U:1:1255415477]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0e4cNIC",
+				"time": 1713112633
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"NOW OMEGAPOCALYPSE\"",
+				"[auto] automatically marked: Cheater | reason: \"HAHAHAHAHA welcome to OMEGATRONIC's kitchen. Today we are makin giant BUGBURGER\"",
+				"[auto] automatically marked: Cheater | reason: \"FOLLOW ME ON X twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"IT'S FINALLY HERE bit.ly/3sm04B4\"",
+				"[auto] automatically marked: Cheater | reason: \"IT'S FINALLY HERE bit.ly/3ORam3O\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"WTF F2\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"WHY U VOTING ME YOU KOOK\"",
+				"[auto] automatically marked: Cheater | reason: \"Oh yeah. Okay.\"",
+				"[auto] automatically marked: Cheater | reason: \"Uh, uh\u2026\"",
+				"[auto] automatically marked: Cheater | reason: \"Come on.\"",
+				"[auto] automatically marked: Cheater | reason: \"There she is.\"",
+				"[auto] automatically marked: Cheater | reason: \"Here we go.\"",
+				"[auto] automatically marked: Cheater | reason: \"Dog video.\""
+			],
+			"steamid": "[U:1:1255432472]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "FOLLOW OMEGATRONIC ON X",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"BUY B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\""
+			],
+			"steamid": "[U:1:1255456087]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATR\u0e49ONIC",
+				"time": 1713103103
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"GREETINGS TF2SERS. I AM OMEGATRONIC AND THIS SERVER IS GOING DOWN.\"",
+				"[auto] automatically marked: Cheater | reason: \"I AM JUST PRETENDING.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"YOU GOT LUCKY.\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"I CAN JUST RESPAWN.\"",
+				"[auto] automatically marked: Cheater | reason: \"Oh my gosh. The robots are defective.\"",
+				"[auto] automatically marked: Cheater | reason: \"OMEGATRONIC IS THE NAME AND BEING BETTER THAN U IS MY GAME.\"",
+				"[auto] automatically marked: Cheater | reason: \">={\"",
+				"[auto] automatically marked: Cheater | reason: \"No, no. They know too much.\"",
+				"[auto] automatically marked: Cheater | reason: \"DID SOMEBODY SAY BOT?\"",
+				"[auto] automatically marked: Cheater | reason: \"Silence.\""
+			],
+			"steamid": "[U:1:1255643470]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEG\u0e49ATRONIC",
+				"time": 1711748057
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\""
+			],
+			"steamid": "[U:1:1255645789]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC (not the bot)",
+				"time": 1694709718
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"IT'S FINALLY HERE bit.ly/3sm04B4\"",
+				"[auto] automatically marked: Cheater | reason: \"I play every day and every night.\"",
+				"[auto] automatically marked: Cheater | reason: \"no one will miss you tbh\"",
+				"[auto] automatically marked: Cheater | reason: \"NOW OMEGAPOCALYPSE\""
+			],
+			"steamid": "[U:1:1255682941]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC'S IRON FISTING",
+				"time": 1694039417
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"IT'S FINALLY HERE bit.ly/3sm04B4\"",
+				"[auto] automatically marked: Cheater | reason: \"You may kneel.\""
+			],
+			"steamid": "[U:1:1255753310]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC\u0e4c",
+				"time": 1711473469
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\""
+			],
+			"steamid": "[U:1:1255761445]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATR\u0e4cONIC",
+				"time": 1713109005
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"...how can we expect them to feel\"",
+				"[auto] automatically marked: Cheater | reason: \"I CAME TO DESTROY.\"",
+				"[auto] automatically marked: Cheater | reason: \"WILL REMEMBER THAT.\"",
+				"[auto] automatically marked: Cheater | reason: \"I might have mentioned it, but it\u2019s the strongest on the market.\"",
+				"[auto] automatically marked: Cheater | reason: \"DUDE I'M NOT CHEATING\"",
+				"[auto] automatically marked: Cheater | reason: \"No one cares!\"",
+				"[auto] automatically marked: Cheater | reason: \"Dad!\"",
+				"[auto] automatically marked: Cheater | reason: \"I AM JUST PRETENDING.\"",
+				"[auto] automatically marked: Cheater | reason: \"WTF F2\""
+			],
+			"steamid": "[U:1:1255800334]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0427\u0438\u043d\u0430\u0437\u0435\u0441",
+				"time": 1695495785
+			},
+			"steamid": "[U:1:1256701837]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "4fortyfour",
+				"time": 1694298560
+			},
+			"steamid": "[U:1:1264806348]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "poop is a black man skin",
+				"time": 1684690415
+			},
+			"steamid": "[U:1:1265193748]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Heisenberg",
+				"time": 1685823332
+			},
+			"steamid": "[U:1:1265389293]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "[VALV\u0e38E]\u2714Lightning\u2606Dust",
+				"time": 1684792290
+			},
+			"steamid": "[U:1:1266329853]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "squizzle",
+				"time": 1690206952
+			},
+			"steamid": "[U:1:1267857063]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u75db\u307f",
+				"time": 1690747551
+			},
+			"steamid": "[U:1:1271294761]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "gimme more",
+				"time": 1685827156
+			},
+			"steamid": "[U:1:1273939688]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Michal",
+				"time": 1691628915
+			},
+			"steamid": "[U:1:1274190551]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Investor in shit",
+				"time": 1679332743
+			},
+			"steamid": "[U:1:1282189321]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "[NC]CATastrophe",
+				"time": 1690499134
+			},
+			"steamid": "[U:1:1282611083]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dead brain",
+				"time": 1687724732
+			},
+			"steamid": "[U:1:1291040786]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Don\u2019t Hug Me I\u2019m Scared",
+				"time": 1682851825
+			},
+			"steamid": "[U:1:1301673440]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "giga.chad2014",
+				"time": 1692647888
+			},
+			"steamid": "[U:1:1304095754]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "[CCCP] COMRADE",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:1310137059]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u2622\ufe0e Ephram \u2622",
+				"time": 1704659792
+			},
+			"steamid": "[U:1:1313783516]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Dylan",
+				"time": 1694298560
+			},
+			"steamid": "[U:1:1326521079]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "batu khan vegapunk",
+				"time": 1689609184
+			},
+			"steamid": "[U:1:1388870717]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Bababoey",
+				"time": 1682704111
+			},
+			"steamid": "[U:1:1389155304]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "float8footman",
+				"time": 1691250159
+			},
+			"steamid": "[U:1:1393946901]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "coolman420",
+				"time": 1690572045
+			},
+			"steamid": "[U:1:1405188555]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Elfatso",
+				"time": 1692392403
+			},
+			"steamid": "[U:1:1408750276]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Tevacae",
+				"time": 1690249659
+			},
+			"steamid": "[U:1:1422040940]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "nope",
+				"time": 1682966106
+			},
+			"steamid": "[U:1:1425256819]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "colin",
+				"time": 1704467027
+			},
+			"steamid": "[U:1:1425553368]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Extra spooky sniper *spooky*",
+				"time": 1705186026
+			},
+			"steamid": "[U:1:1428190529]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "bitchute.com/video/qYhSmjG7BuA4",
+				"time": 1691869602
+			},
+			"steamid": "[U:1:1434346549]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Marulk",
+				"time": 1682907299
+			},
+			"steamid": "[U:1:1438815899]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "ShortWut",
+				"time": 1680813729
+			},
+			"steamid": "[U:1:1442458650]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "retard657",
+				"time": 1689400796
+			},
+			"steamid": "[U:1:1445135144]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "I Love Medic.",
+				"time": 1684515614
+			},
+			"steamid": "[U:1:1446755493]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e34MEGATRONIC",
+				"time": 1689402195
+			},
+			"steamid": "[U:1:1458020670]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "\u2133\u20af\u266a\u266a\u266a\u266a\u266a",
+				"time": 1687793801
+			},
+			"steamid": "[U:1:1467006664]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "\u00d6sterreichischer Maler",
+				"time": 1705181030
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"Attention! I hate niggers!\""
+			],
+			"steamid": "[U:1:1472494292]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Stebby",
+				"time": 1690734216
+			},
+			"steamid": "[U:1:1473866925]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "back",
+				"time": 1691804045
+			},
+			"steamid": "[U:1:1473975961]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Sanses",
+				"time": 1681084655
+			},
+			"steamid": "[U:1:1473978007]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "CEO",
+				"time": 1692479896
+			},
+			"steamid": "[U:1:1474059863]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kirsty",
+				"time": 1691288542
+			},
+			"steamid": "[U:1:1475720535]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "i drink trickstab juice everyda",
+				"time": 1684525251
+			},
+			"steamid": "[U:1:1478269166]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Richard Nixon",
+				"time": 1692479858
+			},
+			"steamid": "[U:1:1486050485]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Lu\u00eds Figo",
+				"time": 1692541662
+			},
+			"steamid": "[U:1:1487115197]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "p00p3r",
+				"time": 1690234324
+			},
+			"steamid": "[U:1:1505887164]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "W+M1",
+				"time": 1690848516
+			},
+			"steamid": "[U:1:1506188399]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Deltapixel",
+				"time": 1682890413
+			},
+			"steamid": "[U:1:1506466152]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DEL\u0e4eTATRONIC",
+				"time": 1684507539
+			},
+			"steamid": "[U:1:1506492033]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DEL\u0e34TA\u0e34TRONIC\u0e34",
+				"time": 1694126064
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic's use of thai"
+			],
+			"steamid": "[U:1:1506541628]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELTATR\u0e4eONIC",
+				"time": 1684507552
+			},
+			"steamid": "[U:1:1506797187]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "killastack",
+				"time": 1680974818
+			},
+			"steamid": "[U:1:1507494306]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "My Money Ain't good ",
+				"time": 1682704113
+			},
+			"steamid": "[U:1:1507808526]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kryks2nd",
+				"time": 1691108212
+			},
+			"steamid": "[U:1:1511848221]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OME\u0e35GATRONIC",
+				"time": 1689424912
+			},
+			"steamid": "[U:1:1512599877]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "angry pencil ghost",
+				"time": 1690206956
+			},
+			"steamid": "[U:1:1512777728]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)Mario_sparky",
+				"time": 1704993680
+			},
+			"steamid": "[U:1:1512779246]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0e34NIC",
+				"time": 1689400780
+			},
+			"steamid": "[U:1:1512948304]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e35MEGATRONIC",
+				"time": 1689407015
+			},
+			"steamid": "[U:1:1513002542]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OM\u0e35EGATRONIC",
+				"time": 1689400691
+			},
+			"steamid": "[U:1:1513147783]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Oph",
+				"time": 1687824229
+			},
+			"steamid": "[U:1:1513159082]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "qt \u2067discord.gg/FB6YuUvQQA",
+				"time": 1682989467
+			},
+			"steamid": "[U:1:1513268594]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "gabi",
+				"time": 1724720865
+			},
+			"proof": [
+				"queueing casual with a friend cheater [U:1:124241804] and F2ing on votekicks"
+			],
+			"steamid": "[U:1:909400724]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e34IC",
+				"time": 1689408166
+			},
+			"steamid": "[U:1:1513281793]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e36OMEGATRONIC",
+				"time": 1689400780
+			},
+			"steamid": "[U:1:1513380473]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e35IC",
+				"time": 1689400780
+			},
+			"steamid": "[U:1:1513463067]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEG\u0e35ATRONIC",
+				"time": 1689400780
+			},
+			"steamid": "[U:1:1513562156]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0e36NIC",
+				"time": 1689409293
+			},
+			"steamid": "[U:1:1513570078]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGAT\u0e36RONIC",
+				"time": 1689403728
+			},
+			"steamid": "[U:1:1513719513]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OME\u0e36GATRONIC",
+				"time": 1689403449
+			},
+			"steamid": "[U:1:1513746991]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEG\u0e36ATRONIC",
+				"time": 1689400739
+			},
+			"steamid": "[U:1:1513795789]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e36MEGATRONIC",
+				"time": 1689407209
+			},
+			"steamid": "[U:1:1513843494]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "qt discord.gg/FB6YuUvQQA",
+				"time": 1687793524
+			},
+			"steamid": "[U:1:1513965466]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Ye",
+				"time": 1690318408
+			},
+			"steamid": "[U:1:1514451873]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "hujeglot22",
+				"time": 1689956993
+			},
+			"steamid": "[U:1:1518006117]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "YOU ARE AN IDIOT \u0e4a \u0e3a",
+				"time": 1687802769
+			},
+			"steamid": "[U:1:1519671061]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Ratchet",
+				"time": 1680888381
+			},
+			"steamid": "[U:1:1520226833]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "qt \u2067discord.gg/FB6YuUvQQA",
+				"time": 1687805733
+			},
+			"steamid": "[U:1:1520543590]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "NastyHulk",
+				"time": 1680888360
+			},
+			"steamid": "[U:1:1521528882]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0421\u041a\u0420\u0418\u041f\u0410\u0427",
+				"time": 1683016159
+			},
+			"steamid": "[U:1:1522368041]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "SniperLfye",
+				"time": 1680888334
+			},
+			"steamid": "[U:1:1524830377]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@RosneGaming",
+				"time": 1695491520
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: RosneGaming"
+			],
+			"steamid": "[U:1:1525015405]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "crazyfucker3456",
+				"time": 1690244229
+			},
+			"steamid": "[U:1:1525924537]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Waffen_SS_Judenvergewaltiger",
+				"time": 1679061634
+			},
+			"steamid": "[U:1:1526015897]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kapdeni98315",
+				"time": 1685800015
+			},
+			"steamid": "[U:1:1527133245]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsafsad",
+				"time": 1679135323
+			},
+			"steamid": "[U:1:1527179103]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "[VALV\u2091] Fagg\u043e\u0442 Terminat\u043e\u0433",
+				"time": 1682940967
+			},
+			"steamid": "[U:1:1528152450]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "TF2 Sniper",
+				"time": 1682704102
+			},
+			"steamid": "[U:1:1530285463]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e36IC",
+				"time": 1689367229
+			},
+			"steamid": "[U:1:1530380307]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "rentfree",
+				"time": 1682984765
+			},
+			"steamid": "[U:1:1530872720]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "EscanorSkies\u30b0\u30fc\u30eb",
+				"time": 1684617043
+			},
+			"steamid": "[U:1:1531056086]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)HEXATRONIC",
+				"time": 1687738413
+			},
+			"steamid": "[U:1:1531716708]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(5)HEXATRONIC",
+				"time": 1687740631
+			},
+			"steamid": "[U:1:1531869157]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "starfall ",
+				"time": 1678495394
+			},
+			"steamid": "[U:1:1532206924]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1687724454
+			},
+			"steamid": "[U:1:1532226955]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1682710898
+			},
+			"steamid": "[U:1:1532246671]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Indian Tech Suport",
+				"time": 1681061309
+			},
+			"steamid": "[U:1:1532678091]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Peugeo Speedfight 3",
+				"time": 1690839175
+			},
+			"steamid": "[U:1:1533303761]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Healmaxxing",
+				"time": 1705423717
+			},
+			"steamid": "[U:1:1533714031]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "peepeepoopoo",
+				"time": 1691520127
+			},
+			"steamid": "[U:1:1536579940]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "zeltis1",
+				"time": 1689612163
+			},
+			"steamid": "[U:1:1536937826]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Primis Richtofen",
+				"time": 1691438093
+			},
+			"steamid": "[U:1:1537117399]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Loneliness gaming",
+				"time": 1689537684
+			},
+			"steamid": "[U:1:1537186095]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Demolition Specialist",
+				"time": 1689524603
+			},
+			"steamid": "[U:1:1537231199]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Yelofish The Anger",
+				"time": 1689609257
+			},
+			"steamid": "[U:1:1537414415]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Pytel The EX Fag Suporter",
+				"time": 1689609160
+			},
+			"steamid": "[U:1:1537473089]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "steph",
+				"time": 1689609675
+			},
+			"steamid": "[U:1:1537882704]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "super-tupoy",
+				"time": 1689609873
+			},
+			"steamid": "[U:1:1538032724]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(4)HEXATRONIC",
+				"time": 1687724453
+			},
+			"steamid": "[U:1:1539185496]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Pain Toaster",
+				"time": 1689611666
+			},
+			"steamid": "[U:1:1539368582]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Grand Wizard",
+				"time": 1689615366
+			},
+			"steamid": "[U:1:1539549247]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "mrxyzjyt",
+				"time": 1689525021
+			},
+			"steamid": "[U:1:1539965418]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "[VALV\u2091] Fagg\u043e\u0442 Terminat\u043e\u0433",
+				"time": 1682941230
+			},
+			"steamid": "[U:1:1540478555]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "some body owes me money",
+				"time": 1689616561
+			},
+			"steamid": "[U:1:1540492536]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "To0M",
+				"time": 1689527588
+			},
+			"steamid": "[U:1:1540657645]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "doggy",
+				"time": 1689519537
+			},
+			"steamid": "[U:1:1542443545]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "fanowbtw",
+				"time": 1690571604
+			},
+			"steamid": "[U:1:1543079742]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "DuaLipa",
+				"time": 1687737371
+			},
+			"steamid": "[U:1:1543475497]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "12345678910111213141516",
+				"time": 1690580202
+			},
+			"steamid": "[U:1:1545587506]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(12)HEXATRONIC",
+				"time": 1687738481
+			},
+			"steamid": "[U:1:1545886382]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1687542141
+			},
+			"steamid": "[U:1:1546247876]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1687793524
+			},
+			"steamid": "[U:1:1546249600]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)HEXATRONIC",
+				"time": 1687793524
+			},
+			"steamid": "[U:1:1546394665]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(6)HEXATRONIC",
+				"time": 1687740629
+			},
+			"steamid": "[U:1:1546443881]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1687793524
+			},
+			"steamid": "[U:1:1546551460]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)HEXATRONIC",
+				"time": 1687738479
+			},
+			"steamid": "[U:1:1546566598]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DoesHotter",
+				"time": 1692541308
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: DoesHotter"
+			],
+			"steamid": "[U:1:1546912043]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "xX_Yvng_Macr0n_Xx",
+				"time": 1684519092
+			},
+			"steamid": "[U:1:1547655196]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Remi Fumo",
+				"time": 1689618361
+			},
+			"steamid": "[U:1:1548293162]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "i eat weed",
+				"time": 1689617548
+			},
+			"steamid": "[U:1:1548331373]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "scout main",
+				"time": 1689424778
+			},
+			"steamid": "[U:1:1548338626]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "mokey man 69",
+				"time": 1704659756
+			},
+			"steamid": "[U:1:1549317627]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e47\u0e47\u0e47\u0e47\u0e47\u0e47\u0e47 Halloween",
+				"time": 1690209457
+			},
+			"steamid": "[U:1:1549412234]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "wedd",
+				"time": 1691685207
+			},
+			"steamid": "[U:1:1549598122]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "EXTERMINATOR SERVICE",
+				"time": 1690105445
+			},
+			"steamid": "[U:1:1549799794]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Minigrim0",
+				"time": 1689524581
+			},
+			"steamid": "[U:1:1549911196]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "ja mowant me",
+				"time": 1708782512
+			},
+			"steamid": "[U:1:1549925739]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)EXTERMINATOR SERVICE",
+				"time": 1690105440
+			},
+			"steamid": "[U:1:1550160641]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Tom F",
+				"time": 1689451792
+			},
+			"steamid": "[U:1:1550166770]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/watch?v=KC-ms4DJIwA",
+				"time": 1690494829
+			},
+			"steamid": "[U:1:1550187502]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Noise spaj",
+				"time": 1691438493
+			},
+			"steamid": "[U:1:1550216565]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Markiplier",
+				"time": 1692716257
+			},
+			"steamid": "[U:1:1550288559]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC #SavingTF2",
+				"time": 1694031840
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1550534730]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0418IC SAVES TF2",
+				"time": 1694039411
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1550557134]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "NOW OMEGAPOCALYPSE!",
+				"time": 1694039411
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1550587495]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/OMEGATRON\u0e48IC",
+				"time": 1694039538
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1550591873]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e36OMEGATRONIC",
+				"time": 1690494345
+			},
+			"steamid": "[U:1:1550677906]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "twitter.com/Omegatroni\u0e48cAI",
+				"time": 1694039329
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1550690744]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "*****ingHams",
+				"time": 1685881556
+			},
+			"steamid": "[U:1:1550806049]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "SkyNet - Discord.gg/WRgscGnCGe",
+				"time": 1689792658
+			},
+			"steamid": "[U:1:1550982080]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Omega (not a bot) Tronic",
+				"time": 1694039411
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551005199]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "polygynous_420",
+				"time": 1689366131
+			},
+			"steamid": "[U:1:1551047010]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "0MEGATR0NIC",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551065367]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0418IC SAVI\u0418G TF2",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551117105]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGAPOCALYPSE 2023",
+				"time": 1694039525
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551153880]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC SAVI\u0418G TF2",
+				"time": 1694039411
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551211848]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGAPOCALYPSE NOW!",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551323805]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "hansonsweetalistairrat5",
+				"time": 1689424776
+			},
+			"steamid": "[U:1:1551530302]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC #savetf2",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551588831]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC #SafeTF2",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1551638629]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "[\u06f7\u0105\u0196\u06f7\u025b] TrannyKiller #Vali",
+				"time": 1687542924
+			},
+			"steamid": "[U:1:1551962239]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "im edging",
+				"time": 1713092293
+			},
+			"steamid": "[U:1:1552889550]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "NO WEAKNESS dsc.gg/tf2gym",
+				"time": 1692830610
+			},
+			"steamid": "[U:1:1553270315]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1692830605
+			},
+			"steamid": "[U:1:1553323168]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1692830615
+			},
+			"steamid": "[U:1:1553638317]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1692830608
+			},
+			"steamid": "[U:1:1553964762]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1692830612
+			},
+			"steamid": "[U:1:1553975237]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "cl_interp 5",
+				"time": 1689720607
+			},
+			"steamid": "[U:1:1554169506]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Botemson",
+				"time": 1690839618
+			},
+			"steamid": "[U:1:1556203385]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Bababoey Fan",
+				"time": 1692147371
+			},
+			"steamid": "[U:1:1560109654]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e3aMEGATRONIC",
+				"time": 1713085383
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562195986]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e47IC",
+				"time": 1712496101
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562356007]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATR\u0e39ONIC",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562373824]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC\u0e3a",
+				"time": 1712260614
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562389861]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mwah :3",
+				"time": 1705178196
+			},
+			"steamid": "[U:1:1562410874]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0418IC REAL MAN",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562485915]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e3aIC",
+				"time": 1711791932
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562555780]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Upset -",
+				"time": 1693950912
+			},
+			"steamid": "[U:1:1562575126]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "IR0N FISTING WITH OMEGATR0NIC",
+				"time": 1694039166
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562734280]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGA\u0e39TRONIC",
+				"time": 1695032889
+			},
+			"steamid": "[U:1:1562788223]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATR\u03a9NIC REAL MAN",
+				"time": 1694074907
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562822296]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "tdchgwgzfrcpkrpf",
+				"time": 1689694630
+			},
+			"steamid": "[U:1:1562845802]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e39MEGATRONIC",
+				"time": 1694710607
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562907493]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0e47NIC",
+				"time": 1712260626
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562995208]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0e3aNIC",
+				"time": 1710588724
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1562997510]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OM\u0e39EGATRONIC",
+				"time": 1694074907
+			},
+			"steamid": "[U:1:1563023617]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e3aOMEGATRONIC",
+				"time": 1713088539
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1563107504]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "barr",
+				"time": 1689958898
+			},
+			"steamid": "[U:1:1563135476]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEG\u0e39ATRONIC",
+				"time": 1694074907
+			},
+			"steamid": "[U:1:1563359520]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONI\u0e47C",
+				"time": 1713102928
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1563372393]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "bidiagonal",
+				"time": 1689611921
+			},
+			"steamid": "[U:1:1563777080]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692826914
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1564067037]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(5)EXTERMINATOR SERVICE",
+				"time": 1690805991
+			},
+			"steamid": "[U:1:1564211493]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1689366615
+			},
+			"steamid": "[U:1:1564353983]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1694393173
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic #SupportOMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI #SaveTF2\""
+			],
+			"steamid": "[U:1:1564362209]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692709802
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1564538244]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)HEXATRONIC",
+				"time": 1694393173
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic #SupportOMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI #SaveTF2\""
+			],
+			"steamid": "[U:1:1564645300]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)EXTERMINATOR SERVICE",
+				"time": 1690105459
+			},
+			"steamid": "[U:1:1564705478]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1690494345
+			},
+			"steamid": "[U:1:1564715083]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692713293
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1564767558]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)HEXATRONIC",
+				"time": 1692713280
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1565070312]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(4)HEXATRONIC",
+				"time": 1692710235
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1565292002]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1690475657
+			},
+			"steamid": "[U:1:1565455583]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1689888420
+			},
+			"steamid": "[U:1:1565579165]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)HEXATRONIC",
+				"time": 1695112879
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1565903155]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1566239384]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1689722285
+			},
+			"steamid": "[U:1:1566247888]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)OMEGATRONIC #SaveTf2",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1566990257]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "stiletto.27951",
+				"time": 1690039074
+			},
+			"steamid": "[U:1:1567007259]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)OMEGATRONIC",
+				"time": 1690202401
+			},
+			"steamid": "[U:1:1567100793]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e37IC",
+				"time": 1712952782
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1567326815]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1694768161
+			},
+			"steamid": "[U:1:1567328516]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "1y2ouysj",
+				"time": 1689943082
+			},
+			"steamid": "[U:1:1567599551]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "mesozoicisis781",
+				"time": 1690105084
+			},
+			"steamid": "[U:1:1567599655]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "plebiscite_0",
+				"time": 1689959133
+			},
+			"steamid": "[U:1:1567703950]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC (not a bot)",
+				"time": 1694711453
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1567770704]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1694767144
+			},
+			"steamid": "[U:1:1567802475]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "slapstick.885",
+				"time": 1689959173
+			},
+			"steamid": "[U:1:1567835723]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O M E G A T R O N I C #SaveTF2",
+				"time": 1694710218
+			},
+			"steamid": "[U:1:1567849707]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1694768163
+			},
+			"steamid": "[U:1:1567868921]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)OMEGATRONIC #saveTF2",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1567914555]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC\u0e38",
+				"time": 1711472238
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568006018]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC #SafeTF2",
+				"time": 1694710294
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568021894]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATR\u0e38ONIC",
+				"time": 1712570242
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568048413]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC\u0e37",
+				"time": 1712681352
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568162923]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONI\u0e38C",
+				"time": 1712948366
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568170605]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(not a bot) OMEGATRONIC",
+				"time": 1694710118
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568362796]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "TOTAL OMEGAPOCALYPSE",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568442466]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONIC TF2 SAVIOR",
+				"time": 1694711440
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1568484486]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ford focus driver",
+				"time": 1690468469
+			},
+			"steamid": "[U:1:1568503241]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1694768155
+			},
+			"steamid": "[U:1:1568571548]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1696932423
+			},
+			"steamid": "[U:1:1568916384]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "eedseaks",
+				"time": 1691112574
+			},
+			"steamid": "[U:1:1568963076]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u8246\u500e\u8464 | china.boosting.win",
+				"time": 1690464369
+			},
+			"steamid": "[U:1:1569928552]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "lol",
+				"time": 1690464369
+			},
+			"steamid": "[U:1:1570187439]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELT4TRONIC",
+				"time": 1690924200
+			},
+			"steamid": "[U:1:1570705742]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELTATRONIC\u0e34",
+				"time": 1692469207
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic's use of thai"
+			],
+			"steamid": "[U:1:1570970445]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELTATR0NIC\u0e34",
+				"time": 1692469096
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic's use of thai"
+			],
+			"steamid": "[U:1:1571549587]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DoesHotter",
+				"time": 1700237577
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: DoesHotter"
+			],
+			"steamid": "[U:1:1574752040]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "rastislav",
+				"time": 1691525545
+			},
+			"steamid": "[U:1:1577574277]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1694297048
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1578363094]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1695032888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1578875026]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1692716315
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1578981393]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(7)HEXATRONIC",
+				"time": 1694393166
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583206845]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONI\u0e39C",
+				"time": 1712504462
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1583231394]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1694296884
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583305934]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e39OMEGATRONIC",
+				"time": 1713102916
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1583329915]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692716575
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583392484]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)HEXATRONIC",
+				"time": 1692710235
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583430942]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692709743
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583471621]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1692709378
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583589930]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692716335
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583611459]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692709664
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583688317]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1692713293
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583736496]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1694296760
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583763652]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRO\u0e39NIC",
+				"time": 1710504593
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1583855273]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATR\u0e39ONIC",
+				"time": 1710506289
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic"
+			],
+			"steamid": "[U:1:1583962767]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1692716575
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1583994491]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "IamHeavyWeaponsGuY",
+				"time": 1695549771
+			},
+			"steamid": "[U:1:1584084404]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(8)HEXATRONIC",
+				"time": 1694393173
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1584120015]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1694391528
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1584123023]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1692710235
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1584198199]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)HEXATRONIC",
+				"time": 1692716575
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1584460929]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1692713639
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1584522134]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676059
+			},
+			"steamid": "[U:1:1584604818]"
+		},
+		{
+			"attributes": [
+				"cheater",
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "Demonomania",
+				"time": 1695497273
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"Nigger Nigger Nigger Nigger Nigger Nigger Nigger Nigger Nigger Nigger\"",
+				"[auto] automatically marked: Racist | reason: \"Fuck Niggers, White Power.\"",
+				"[auto] automatically marked: Racist | reason: \"Kill All Niggers.\"",
+				"[auto] automatically marked: Racist | reason: \"Fuck Niggers ( \u0361\u00b0 \u035c\u0296 \u0361\u00b0)\""
+			],
+			"steamid": "[U:1:1584703937]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELTATR0NIC =}",
+				"time": 1705956668
+			},
+			"steamid": "[U:1:1584804485]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676059
+			},
+			"steamid": "[U:1:1585933471]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "shoppy.gg/product/a8mJIFW",
+				"time": 1693987882
+			},
+			"steamid": "[U:1:1586391470]"
+		},
+		{
+			"attributes": [
+				"racist"
+			],
+			"last_seen": {
+				"player_name": "blazivoj",
+				"time": 1704493899
+			},
+			"proof": [
+				"[auto] automatically marked: Racist | reason: \"i hate niggers\""
+			],
+			"steamid": "[U:1:1588052219]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1695112860
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1591022633]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)\ud3ec\ucee4 \ud398\uc774\ud06c",
+				"time": 1704835468
+			},
+			"steamid": "[U:1:1595313413]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697761370
+			},
+			"steamid": "[U:1:1598109604]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712314381
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1598902352]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712314532
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1598994164]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)discord.gg/savetf2 NW",
+				"time": 1712315549
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599040600]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712315784
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599167999]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712526648
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599319478]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712314330
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym",
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599353968]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1703778281
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym"
+			],
+			"steamid": "[U:1:1599451868]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676538
+			},
+			"steamid": "[U:1:1599468278]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712315898
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym",
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599541715]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)discord.gg/savetf2 NW",
+				"time": 1712315898
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym",
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599559070]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676059
+			},
+			"steamid": "[U:1:1599588734]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712315530
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599734524]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712528258
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1599892226]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1704029875
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym"
+			],
+			"steamid": "[U:1:1599966316]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1712526919
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym"
+			],
+			"steamid": "[U:1:1600003847]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1710535052
+			},
+			"steamid": "[U:1:1600062595]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712875772
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1600080987]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)discord.gg/savetf2 NW",
+				"time": 1710535847
+			},
+			"steamid": "[U:1:1600093524]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676535
+			},
+			"steamid": "[U:1:1600148594]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712526148
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1600165749]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712949657
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1600214244]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)discord.gg/savetf2 NW",
+				"time": 1710534777
+			},
+			"steamid": "[U:1:1600326673]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)discord.gg/savetf2 NW",
+				"time": 1712526642
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1600392042]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)discord.gg/savetf2 NW",
+				"time": 1712949771
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1600426916]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/tf2gym NO WEAKNESS",
+				"time": 1713046679
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: TF2Gym"
+			],
+			"steamid": "[U:1:1600671216]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676523
+			},
+			"steamid": "[U:1:1601152131]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676059
+			},
+			"steamid": "[U:1:1601596117]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "help me",
+				"time": 1704673053
+			},
+			"steamid": "[U:1:1601775162]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELTATRONIC =/",
+				"time": 1706215600
+			},
+			"steamid": "[U:1:1602217018]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676059
+			},
+			"steamid": "[U:1:1602229939]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1697676530
+			},
+			"steamid": "[U:1:1602356091]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/po\u0e4a\u0e4ati\u0e4a\u0e4ao\u0e4an",
+				"time": 1703973676
+			},
+			"steamid": "[U:1:1602367313]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/pot\u0e4a\u0e4a\u0e4a\u0e4ai\u0e4a\u0e4a",
+				"time": 1704028694
+			},
+			"steamid": "[U:1:1602536652]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "osama is the best",
+				"time": 1697763201
+			},
+			"steamid": "[U:1:1602565320]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "cricket",
+				"time": 1704673055
+			},
+			"steamid": "[U:1:1602667871]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/p\u0e4a\u0e4ao\u0e4a\u0e4a\u0e4ation\u0e4a",
+				"time": 1703973676
+			},
+			"steamid": "[U:1:1602671340]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/po\u0e4a\u0e4a\u0e4a\u0e4ati\u0e4a\u0e4aon",
+				"time": 1703973676
+			},
+			"steamid": "[U:1:1602686893]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/p\u0e4ao\u0e4at\u0e4ai\u0e4ao\u0e4an\u0e4a",
+				"time": 1703973676
+			},
+			"steamid": "[U:1:1602819325]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/p\u0e4ao\u0e4ation",
+				"time": 1703973797
+			},
+			"steamid": "[U:1:1602846537]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/p\u0e4ao\u0e4a\u0e4a\u0e4ation",
+				"time": 1705494738
+			},
+			"steamid": "[U:1:1602940664]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/potio\u0e4a\u0e4a\u0e4an",
+				"time": 1709898297
+			},
+			"steamid": "[U:1:1603000734]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1702331619
+			},
+			"steamid": "[U:1:1603394703]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "d\u0e4asc.gg/potion",
+				"time": 1704028694
+			},
+			"steamid": "[U:1:1603451313]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/p\u0e4aotion",
+				"time": 1705686825
+			},
+			"steamid": "[U:1:1603548602]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1702331625
+			},
+			"steamid": "[U:1:1603562964]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/pot\u0e4aion",
+				"time": 1708166222
+			},
+			"steamid": "[U:1:1603574594]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1702331616
+			},
+			"steamid": "[U:1:1603736476]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1702331620
+			},
+			"steamid": "[U:1:1603904732]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mario_sparky",
+				"time": 1704993677
+			},
+			"steamid": "[U:1:1606570392]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/savetf2 NW",
+				"time": 1712526793
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Advertising Bots"
+			],
+			"steamid": "[U:1:1608348158]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\ud3ec\ucee4 \ud398\uc774\ud06c",
+				"time": 1704835310
+			},
+			"steamid": "[U:1:1608534294]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ds\u0e4ac.gg/theplatypu\u0e4as",
+				"time": 1703776230
+			},
+			"steamid": "[U:1:1608774348]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "t\u0e4ahe\u0e4a pla\u0e4atypus\u0e4a",
+				"time": 1702771406
+			},
+			"steamid": "[U:1:1608775775]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "tempura",
+				"time": 1701890560
+			},
+			"steamid": "[U:1:1608901711]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRON\u0e49IC",
+				"time": 1713101039
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"Uh\u2026\"",
+				"[auto] automatically marked: Cheater | reason: \"AN UPDATE JUST DROPPED, RESTART YOUR GAME.\"",
+				"[auto] automatically marked: Cheater | reason: \"WILL REMEMBER THAT.\"",
+				"[auto] automatically marked: Cheater | reason: \"Uh-oh.\"",
+				"[auto] automatically marked: Cheater | reason: \"Watch out. kRiOniks2604 coming at ya.\"",
+				"[auto] automatically marked: Cheater | reason: \"\u041c\u0438\u0448\u043a\u0430 \u0413\u0440\u0435\u043d\u043d\u0438 #SaveTF, stop.\""
+			],
+			"steamid": "[U:1:1609771942]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEGATRONI\u0e49C",
+				"time": 1712262206
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"I CAME TO DESTROY.\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"GREETINGS TF2SERS. I AM OMEGATRONIC AND THIS SERVER IS GOING DOWN.\"",
+				"[auto] automatically marked: Cheater | reason: \"Uh, sure, but, you know, you could experience things a whole lot better without that camera.\"",
+				"[auto] automatically marked: Cheater | reason: \"DID YOU MISS ME?\"",
+				"[auto] automatically marked: Cheater | reason: \"I'LL BE BACK LATER ANYWAY.\"",
+				"[auto] automatically marked: Cheater | reason: \"Your eyes are nature\u2019s camera.\""
+			],
+			"steamid": "[U:1:1610235132]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4eDELTA\u0e4eTRONIC",
+				"time": 1706215738
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1611346895]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DEL\u0e4cTATRONIC",
+				"time": 1711282473
+			},
+			"steamid": "[U:1:1611768833]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "D\u0e3aELTATRONIC\u0e3a",
+				"time": 1706215600
+			},
+			"steamid": "[U:1:1612206846]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4dH\u0e4dEXA\u0e4dTR\u0e4dONIC",
+				"time": 1705180159
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"Again, I end up with losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"As always, losers try to kick the guy carrying the team >={\"",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1613643985]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4d\u0e4d\u0e4dEXATRONI\u0e4dC",
+				"time": 1705185453
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1613736848]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXA\u0e4dT\u0e4dR\u0e4dONIC",
+				"time": 1711472358
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Are you guys really kicking me? You're all losing, you guys shouldn't.\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1613815116]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4d\u0e4dHEXATRONIC\u0e4d",
+				"time": 1705683688
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_b\u0e4dot\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"And here we go again with losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"HEY F2! I WAS HELPING YOU R\u0e4dETA\u0e4dRDS\u0e4d!\"",
+				"[auto] automatically marked: Cheater | reason: \"Stop calling me a b\u0e4dot, D\u0e4dumba\u0e4dss.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"Shutup you r\u0e4detard, You're the b\u0e4dot.\""
+			],
+			"steamid": "[U:1:1613931740]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HE\u0e4d\u0e4dX\u0e4d\u0e4dATRON\u0e4dIC",
+				"time": 1705349509
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1613985271]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1703961965
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"Again, I end up with losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"Losers, kick THIS loser.\"",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614015470]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC\u0e4d",
+				"time": 1705519846
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"Losers, I'm here.\"",
+				"[auto] automatically marked: Cheater | reason: \"HEY F2! What is wrong with you all?!\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless dumbasses!\"",
+				"[auto] automatically marked: Cheater | reason: \"YOU CAN MAKE ME LEAVE! t.me/hexatronic_b\u0e4dot\"",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_b\u0e4dot\"",
+				"[auto] automatically marked: Cheater | reason: \"Stop that, You are making yourself look like a j\u0e4dack\u0e4das\u0e4ds!\"",
+				"[auto] automatically marked: Cheater | reason: \"Bot vote everyone! Press F2!\"",
+				"[auto] automatically marked: Cheater | reason: \"Alright guys F1 this guy is black.\""
+			],
+			"steamid": "[U:1:1614037262]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HE\u0e4dXATRONI\u0e4d\u0e4dC",
+				"time": 1705838827
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"HEY F2! What is wrong with you all?!\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614045349]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXA\u0e4dT\u0e4dR\u0e4d\u0e4dONIC\u0e4d",
+				"time": 1705519847
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"May I suggest something? STOP KICKING OUT PRO PLAYERS LIKE ME, LOSERS.\"",
+				"[auto] automatically marked: Cheater | reason: \"I see, I have to carry another match.\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614067084]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEX\u0e4dA\u0e4dT\u0e4dRONIC\u0e4d\u0e4d",
+				"time": 1705838512
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614088280]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4d\u0e4d\u0e4dEXA\u0e4dTRONIC\u0e4d",
+				"time": 1710506486
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614099323]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXA\u0e4d\u0e4dTRO\u0e4dNIC\u0e4d\u0e4d",
+				"time": 1711306605
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614130495]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATR\u0e4dONIC",
+				"time": 1705839620
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614144484]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4dHEX\u0e4dAT\u0e4dR\u0e4dON\u0e4dIC",
+				"time": 1711285372
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Press 'F2', Press 'F2'. I SAID PRESS 'F2' LOSERS.\"",
+				"[auto] automatically marked: Cheater | reason: \"And here we go again, losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"May you stop calling me a b\u0e4eo\u0e4et\u0e4e?\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614160427]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEX\u0e4dA\u0e4dTRONIC",
+				"time": 1711576282
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614185227]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1704228211
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"Losers, I'm here.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614189359]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXA\u0e4d\u0e4dTRONIC\u0e4d\u0e4d",
+				"time": 1705520274
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614199717]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.\u0e4agg/theplatypus",
+				"time": 1705095077
+			},
+			"steamid": "[U:1:1614207564]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)HEXATRONIC",
+				"time": 1704668358
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones"
+			],
+			"steamid": "[U:1:1614219712]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HE\u0e4dXATRONI\u0e4d\u0e4dC\u0e4d\u0e4d",
+				"time": 1705011490
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"b\u0e4eo\u0e4et\u0e4e? What's the problem? Is it because you are inferior to me? Loser. >=}\""
+			],
+			"steamid": "[U:1:1614239127]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4dEX\u0e4dATR\u0e4dON\u0e4dIC",
+				"time": 1711307601
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614243481]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4dH\u0e4dEXATRO\u0e4d\u0e4d\u0e4dNIC",
+				"time": 1705518429
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"Press 'F2', Press 'F2'. I SAID PRESS 'F2' LOSERS.\"",
+				"[auto] automatically marked: Cheater | reason: \"Greetings losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614265005]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXAT\u0e4dRONI\u0e4dC",
+				"time": 1710506478
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614288419]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4dEX\u0e4dATR\u0e4dONI\u0e4dC",
+				"time": 1710588662
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_bot\"",
+				"[auto] automatically marked: Cheater | reason: \"Are you guys really kicking me? You're all losing, you guys shouldn't.\"",
+				"[auto] automatically marked: Cheater | reason: \"I see, I have to carry another match.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Hello, hello, losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"Spam 'F2' on your keyboard. Press 'F1' if you agree to be a loser.\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\"",
+				"[auto] automatically marked: Cheater | reason: \"I am impersonating b\u0e4eo\u0e4et\u0e4es, losers always cry >=}\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614322792]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXA\u0e4dTR\u0e4dONIC\u0e4d\u0e4d",
+				"time": 1711307343
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614374967]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4dEX\u0e4d\u0e4dA\u0e4dTRONIC",
+				"time": 1711563918
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Are you guys really kicking me? You're all losing, you guys shouldn't.\"",
+				"[auto] automatically marked: Cheater | reason: \"Losers, I'm here.\"",
+				"[auto] automatically marked: Cheater | reason: \"People call me b\u0e4eo\u0e4et\u0e4e, but they are wrong.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614378334]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4adsc.gg/theplatypus\u0e4a",
+				"time": 1703459652
+			},
+			"steamid": "[U:1:1614477113]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HE\u0e4dXATRON\u0e4dIC\u0e4d\u0e4d\u0e4d",
+				"time": 1710506470
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614480800]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4dHE\u0e4dX\u0e4dATRONIC",
+				"time": 1705178553
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614490458]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4dHE\u0e4dXAT\u0e4dRONIC",
+				"time": 1705011489
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"People call me b\u0e4eo\u0e4et\u0e4e, but they are wrong.\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"You are a retard, YOU are a b\u0e4eo\u0e4et\u0e4e.\""
+			],
+			"steamid": "[U:1:1614510426]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)HEXATRONIC",
+				"time": 1704562331
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\"",
+				"[auto] automatically marked: Cheater | reason: \"HEY F2! What is wrong with you all?!\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614510534]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATR\u0e4d\u0e4dO\u0e4dNI\u0e4dC",
+				"time": 1710179820
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Hello, hello, losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"Press 'F2', Press 'F2'. I SAID PRESS 'F2' LOSERS.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614558349]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXA\u0e4dTRONIC",
+				"time": 1711285307
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614573982]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEX\u0e4dATRONI\u0e4dC",
+				"time": 1705180178
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"As always, losers try to kick the guy carrying the team >={\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\"",
+				"[auto] automatically marked: Cheater | reason: \"Don't make you look like more than a loser.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614582378]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1704562333
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_bot\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Greetings losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"Press 'F2', Press 'F2'. I SAID PRESS 'F2' LOSERS.\""
+			],
+			"steamid": "[U:1:1614603295]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1704028419
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"Greetings losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"What? Why we haven't kicked the useless player yet?\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"Are you guys really kicking me? You're all losing, you guys shouldn't.\""
+			],
+			"steamid": "[U:1:1614667021]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HE\u0e4d\u0e4dXA\u0e4dTRON\u0e4dIC",
+				"time": 1710534825
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614669475]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4dHEX\u0e4d\u0e4d\u0e4dAT\u0e4dRONIC",
+				"time": 1705518459
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\"",
+				"[auto] automatically marked: Cheater | reason: \"Press 'F2', Press 'F2'. I SAID PRESS 'F2' LOSERS.\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"And here we go again, losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614695009]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXAT\u0e4d\u0e4dR\u0e4dONI\u0e4dC",
+				"time": 1711303173
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_bot\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"HEY F2! What is wrong with you all?!\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"People call me b\u0e4eo\u0e4et\u0e4e, but they are wrong.\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Greetings losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"Press 'F2', Press 'F2'. I SAID PRESS 'F2' LOSERS.\""
+			],
+			"steamid": "[U:1:1614719757]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1704578478
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"I see, I have to carry another match.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1614729676]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATRONIC",
+				"time": 1703961677
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"What's up useless humans!\""
+			],
+			"steamid": "[U:1:1614773093]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4dEXATRONIC",
+				"time": 1705519719
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"Are you guys really kicking me? You're all losing, you guys shouldn't.\"",
+				"[auto] automatically marked: Cheater | reason: \"I see, I have to carry another match.\"",
+				"[auto] automatically marked: Cheater | reason: \"IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614858504]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATR\u0e4dONIC",
+				"time": 1705349551
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614858597]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEX\u0e4dATR\u0e4d\u0e4dONI\u0e4dC\u0e4d",
+				"time": 1711294332
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"Hello, hello, losers.\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614883321]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HE\u0e4dXATRO\u0e4dNIC",
+				"time": 1711284046
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic Clones",
+				"[auto] automatically marked: Cheater | reason: \"\u0e4cB\u0e4cO\u0e4cT\u0e4c IMMUNITY t.me/hexatronic_\u0e4cb\u0e4co\u0e4ct\u0e4c\"",
+				"[auto] automatically marked: Cheater | reason: \"Losers, I'm here.\"",
+				"[auto] automatically marked: Cheater | reason: \"Are you guys really kicking me? You're all losing, you guys shouldn't.\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1614884687]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DoesHotter",
+				"time": 1705345079
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: DoesHotter",
+				"[auto] automatically marked: Cheater | reason: \"Uninstall faggot \u0424\u043b\u0430\u0442\u0435\u0440\u0448\u0430\u0439.\""
+			],
+			"steamid": "[U:1:1614908144]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEXATR\u0e4dONIC",
+				"time": 1711563898
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1615057679]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEX\u0e4dAT\u0e4dRONIC",
+				"time": 1710506281
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1615111327]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELTAT\u0e3aRO\u0e3aNIC\u0e3a",
+				"time": 1706215597
+			},
+			"steamid": "[U:1:1616626401]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DE\u0e3aLTATRONIC",
+				"time": 1706215600
+			},
+			"steamid": "[U:1:1617364010]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "D\u0e3aELTA\u0e3aTRON\u0e3aIC",
+				"time": 1706215600
+			},
+			"steamid": "[U:1:1617366596]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e3aD\u0e3aELTATRONIC\u0e3a",
+				"time": 1706215600
+			},
+			"steamid": "[U:1:1617790630]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DELT\u0e4cA\u0e4cTRO\u0e4cNIC",
+				"time": 1711282470
+			},
+			"steamid": "[U:1:1618648508]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "D\u0e4cELT\u0e4cATRONI\u0e4cC\u0e4c",
+				"time": 1712420946
+			},
+			"steamid": "[U:1:1619132020]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "DE\u0e4cLTATRO\u0e4cN\u0e4cIC",
+				"time": 1711647880
+			},
+			"steamid": "[U:1:1619262528]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "deth",
+				"time": 1703862875
+			},
+			"steamid": "[U:1:1620134743]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1703862875
+			},
+			"steamid": "[U:1:1620757503]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u9ed1\u9b3c",
+				"time": 1703862875
+			},
+			"steamid": "[U:1:1621021688]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "d\u0e4a\u0e4a\u0e4asc\u0e4a.\u0e4ag\u0e4ag/potion",
+				"time": 1703973746
+			},
+			"steamid": "[U:1:1621891037]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1703973462
+			},
+			"steamid": "[U:1:1622203451]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/\u0e4apoti\u0e4aon\u0e4a",
+				"time": 1703975208
+			},
+			"steamid": "[U:1:1622436431]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "d\u0e4asc.\u0e4agg/\u0e4ap\u0e4aot\u0e4aion",
+				"time": 1705686743
+			},
+			"steamid": "[U:1:1622488427]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "d\u0e4a\u0e4asc.gg/potion\u0e4a",
+				"time": 1704028694
+			},
+			"steamid": "[U:1:1622691578]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "hmmm",
+				"time": 1703344266
+			},
+			"steamid": "[U:1:1622745597]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "dsc.gg/poti\u0e4a\u0e4aon\u0e4a\u0e4a",
+				"time": 1704028694
+			},
+			"steamid": "[U:1:1623055103]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Gimme a hug man",
+				"time": 1706215503
+			},
+			"steamid": "[U:1:1623737089]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "stefan",
+				"time": 1705616601
+			},
+			"steamid": "[U:1:1625282623]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "Lee",
+				"time": 1690762479
+			},
+			"steamid": "[U:1:1627542232]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "HEX\u0e4dAT\u0e4dRON\u0e4dIC",
+				"time": 1711285179
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\""
+			],
+			"steamid": "[U:1:1631657046]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)ofash-o-matic",
+				"time": 1705268149
+			},
+			"steamid": "[U:1:1633334310]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)rosegold",
+				"time": 1711576905
+			},
+			"steamid": "[U:1:1637926282]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)rosegold",
+				"time": 1711576902
+			},
+			"steamid": "[U:1:1638432838]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "susuusususus",
+				"time": 1705008080
+			},
+			"steamid": "[U:1:1639148225]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Dream innovate.tf",
+				"time": 1705494141
+			},
+			"steamid": "[U:1:1645015491]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@p2l - RETURN",
+				"time": 1705348737
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: youtube.com/@p2l"
+			],
+			"steamid": "[U:1:1648475358]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ofash-o-matic",
+				"time": 1705362553
+			},
+			"steamid": "[U:1:1648684084]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ofash-o-matic",
+				"time": 1705181581
+			},
+			"steamid": "[U:1:1648788273]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ofash-o-matic",
+				"time": 1705362859
+			},
+			"steamid": "[U:1:1648840477]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@p2l #fuckt\u0e47f2",
+				"time": 1710504664
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: youtube.com/@p2l"
+			],
+			"steamid": "[U:1:1648851457]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "youtube.com/@p2l - RETURN",
+				"time": 1705618207
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: youtube.com/@p2l"
+			],
+			"steamid": "[U:1:1648857970]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ofash-o-matic",
+				"time": 1705268099
+			},
+			"steamid": "[U:1:1648910543]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)ofash-o-matic",
+				"time": 1705268152
+			},
+			"steamid": "[U:1:1649333523]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ofash-o-matic",
+				"time": 1705154140
+			},
+			"steamid": "[U:1:1649652348]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)ofash-o-matic",
+				"time": 1705154144
+			},
+			"steamid": "[U:1:1649863277]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ofash-o-matic",
+				"time": 1706047921
+			},
+			"steamid": "[U:1:1659511300]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/ridgeinn 53",
+				"time": 1712392257
+			},
+			"steamid": "[U:1:1662756522]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/ridgeinn 75",
+				"time": 1712392067
+			},
+			"steamid": "[U:1:1664275564]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)POLSKAHOOK",
+				"time": 1711575877
+			},
+			"steamid": "[U:1:1665194991]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/ridgeinn 19",
+				"time": 1712392596
+			},
+			"steamid": "[U:1:1667210804]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Fyro",
+				"time": 1712951170
+			},
+			"steamid": "[U:1:1669808859]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "discord.gg/ridgeinn 82",
+				"time": 1712392067
+			},
+			"steamid": "[U:1:1671282868]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "AUSTRALIAN SNIPER 7",
+				"time": 1712420944
+			},
+			"steamid": "[U:1:1681492984]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "ceaserplays",
+				"time": 1713092293
+			},
+			"steamid": "[U:1:1681958071]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mech\u0304inator",
+				"time": 1712876307
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"I am not a bo\u25cc\u0e4et.\""
+			],
+			"steamid": "[U:1:1682218950]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mechin\u0101tor",
+				"time": 1711307420
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"I am not a bo\u25cc\u0e4et.\""
+			],
+			"steamid": "[U:1:1682636797]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "H\u0e4dE\u0e4dXA\u0e4dT\u0e4dR\u0e4dONIC",
+				"time": 1710179888
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/@Hexatr0nic\"",
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/HexatronicAI\""
+			],
+			"steamid": "[U:1:1685300938]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "AUSTRALIAN SNIPER 1",
+				"time": 1712392067
+			},
+			"steamid": "[U:1:1685810814]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "shelo4",
+				"time": 1713102137
+			},
+			"steamid": "[U:1:1686093214]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "AUSTRALIAN SNIPER 3",
+				"time": 1712420941
+			},
+			"steamid": "[U:1:1686245691]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 6",
+				"time": 1711575873
+			},
+			"steamid": "[U:1:1686571427]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 16",
+				"time": 1712260034
+			},
+			"steamid": "[U:1:1686885302]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"time": 1712260014
+			},
+			"steamid": "[U:1:1687178764]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 1",
+				"time": 1712420871
+			},
+			"steamid": "[U:1:1687242266]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 11",
+				"time": 1712260022
+			},
+			"steamid": "[U:1:1687280250]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 18",
+				"time": 1712260017
+			},
+			"steamid": "[U:1:1687331336]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 20 ={",
+				"time": 1712420880
+			},
+			"steamid": "[U:1:1687425182]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "kitty-bot 21 ={",
+				"time": 1712420883
+			},
+			"steamid": "[U:1:1687469261]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "\u0e4eOMEGATRONIC",
+				"time": 1712523721
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"Wanna show your sister who you\u2019re talking to?\"",
+				"[auto] automatically marked: Cheater | reason: \"OMEGATRONIC IS THE NAME AND BEING BETTER THAN U IS MY GAME.\"",
+				"[auto] automatically marked: Cheater | reason: \"What? No. I\u2019m not doing anything!\"",
+				"[auto] automatically marked: Cheater | reason: \"Sorry. Force of habit.\"",
+				"[auto] automatically marked: Cheater | reason: \"I AM NOT A BOT.\"",
+				"[auto] automatically marked: Cheater | reason: \"Hello, slovenly girl.\"",
+				"[auto] automatically marked: Cheater | reason: \"YOU KOOK WHY WOULD YOU KICK ME LIKE THAT\"",
+				"[auto] automatically marked: Cheater | reason: \"Hey, guys.\"",
+				"[auto] automatically marked: Cheater | reason: \"We received your care package for kavkovdaniil.\""
+			],
+			"steamid": "[U:1:1689366838]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "BOOMY LOOMY",
+				"time": 1712325637
+			},
+			"steamid": "[U:1:1690752307]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "BOOMY LOOMY",
+				"time": 1712394084
+			},
+			"steamid": "[U:1:1690852203]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mec\u1e25ina\u1e6dor",
+				"time": 1712948377
+			},
+			"steamid": "[U:1:1691922568]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "O\u0e4eMEGATRONIC",
+				"time": 1710535210
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: Omegatronic",
+				"[auto] automatically marked: Cheater | reason: \"- Are you thinking what I'm thinking?\"",
+				"[auto] automatically marked: Cheater | reason: \"I PLAY EVERY DAY AND EVERY NIGHT.\"",
+				"[auto] automatically marked: Cheater | reason: \"YOU MAY KNEEL.\"",
+				"[auto] automatically marked: Cheater | reason: \"- I sure am.\"",
+				"[auto] automatically marked: Cheater | reason: \"PROVIDING NEW, BETTER TF2 EXPERIENCE.\"",
+				"[auto] automatically marked: Cheater | reason: \"- It gave me chills.\""
+			],
+			"steamid": "[U:1:1692679649]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "M\u00e9chinator",
+				"time": 1712504059
+			},
+			"steamid": "[U:1:1692850708]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mec\u0304hinator",
+				"time": 1711404802
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"I am not a bo\u25cc\u0e4et.\""
+			],
+			"steamid": "[U:1:1692923775]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OM\u0e4eEGATRONIC",
+				"time": 1713084719
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\""
+			],
+			"steamid": "[U:1:1693063551]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mechin\u00e5tor",
+				"time": 1711304404
+			},
+			"steamid": "[U:1:1693092657]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mec\u0304hina\u1e6for",
+				"time": 1711304099
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"I am not a bo\u25cc\u0e4et.\""
+			],
+			"steamid": "[U:1:1693169043]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "OMEG\u0e4eATRONIC",
+				"time": 1712504247
+			},
+			"proof": [
+				"[auto] automatically marked: Cheater | reason: \"twitter.com/OmegatronicAI\"",
+				"[auto] automatically marked: Cheater | reason: \"B\u0e4eOT IMMUNITY shoppy.gg/@OMEGATRONIC\"",
+				"[auto] automatically marked: Cheater | reason: \"youtube.com/OMEGATRONIC\""
+			],
+			"steamid": "[U:1:1693284932]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "54yp3lnn5vhyc",
+				"time": 1710587088
+			},
+			"steamid": "[U:1:1694495373]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mec\u1e25inator",
+				"time": 1713085457
+			},
+			"steamid": "[U:1:1695430738]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "M\u00eachina\u1e6d\u00f2r",
+				"time": 1711405448
+			},
+			"steamid": "[U:1:1696643703]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(3)POLSKAHOOK",
+				"time": 1711575871
+			},
+			"steamid": "[U:1:1698855779]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(5)POLSKAHOOK",
+				"time": 1711575877
+			},
+			"steamid": "[U:1:1698856210]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)POLSKAHOOK",
+				"time": 1711575866
+			},
+			"steamid": "[U:1:1699670085]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "POLSKAHOOK",
+				"time": 1711575877
+			},
+			"steamid": "[U:1:1699720389]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(4)POLSKAHOOK",
+				"time": 1711575864
+			},
+			"steamid": "[U:1:1699759388]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(1)youtube.com/@brazilianlord",
+				"time": 1713101183
+			},
+			"steamid": "[U:1:1699769395]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "(2)youtube.com/@brazilianlord",
+				"time": 1713101185
+			},
+			"steamid": "[U:1:1699819470]"
+		},
+		{
+			"attributes": [
+				"suspicious"
+			],
+			"last_seen": {
+				"player_name": "doomfist overwatc",
+				"time": 1712527053
+			},
+			"steamid": "[U:1:1699976843]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Honk",
+				"time": 1712314462
+			},
+			"steamid": "[U:1:1702355447]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Logan",
+				"time": 1712607233
+			},
+			"steamid": "[U:1:1708034021]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "zhencore",
+				"time": 1712947911
+			},
+			"steamid": "[U:1:1711121616]"
+		}
+	]
+}
+

@@ -1,0 +1,41 @@
+# TF2 cheater masterlist
+
+[`playerlist.masterlist.json`](https://raw.githubusercontent.com/zphrus/tf2-cheater-masterlist/main/playerlist.masterlist.json)
+merges 15 public TF2 cheater lists and lists each account once. It is a
+[TF2 Bot Detector playerlist (schema v3)](https://github.com/PazerOP/tf2_bot_detector/blob/master/schemas/v3/playerlist.schema.json),
+so add its raw URL to any tool that reads playerlists.
+
+## Entries
+
+```json
+{"steamid":"[U:1:426937]","attributes":["cheater"],"proof":["rijin: Azure","d3fc0n6-friend","d3fc0n6-vac"],"last_seen":{"player_name":"Azure","time":0}}
+```
+
+- `attributes` is `["cheater"]` when a confirmed list names the account and `["suspicious"]` when only the d3fc0n6
+  lists name it. Those lists come from cheat group membership and shared friends, which is not proof. Tools that act
+  on `cheater` alone skip the suspicious accounts.
+- `proof` has one line per source in the form `list`, `list: alias` or `list: alias: group or detail`.
+- `last_seen.player_name` is the first alias a source gives. `time` is 0 because the sources give no common time.
+- `file_info.description` starts with the time the list last changed, in UTC.
+
+## Sources
+
+| Lists | What counts |
+|---|---|
+| vorobey-hackerpolice, naughtylist, shitlist, milenko-cumulative, tf2bd-trusted, wget-biglist, tf2bd-official, sleepy, sleepy-bots, sleepy-no-proof | playerlist entries marked `cheater` |
+| rijin | RijiN `alias.json`, minus staff, YouTuber and personal-label groups |
+| rijin-2026 | RijiN detection dump in `inputs/rijin-2026.json` |
+| d3fc0n6-friend, d3fc0n6-group, d3fc0n6-vac | every entry of [d3fc0n6/CheaterList](https://github.com/d3fc0n6/CheaterList), as suspicious (no longer updated) |
+
+## Updating
+
+The workflow in `.github/workflows/update.yml` runs every 2 hours and commits the list only when an entry changed.
+Raw downloads are kept in `cache/`, and a source that fails to download uses its last saved copy.
+
+Build it locally with Python 3.8 or later:
+
+```
+python -I masterlist.py --cache cache --rijin2026 inputs/rijin-2026.json
+```
+
+Add `--offline` to build from `cache/` without downloading.
