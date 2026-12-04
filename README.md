@@ -29,8 +29,9 @@ so add its raw URL to any tool that reads playerlists.
 
 ## Updating
 
-The workflow in `.github/workflows/update.yml` runs every 2 hours and commits the list only when an entry changed.
-Raw downloads are kept in `cache/`, and a source that fails to download uses its last saved copy.
+The workflow in `.github/workflows/update.yml` checks the sources about every 2 hours, as GitHub schedules allow. The
+list is rebuilt and committed only when a source has changed, so the time in `file_info.description` is when that last
+happened. Raw downloads are kept in `cache/`, and a source that fails to download uses its last saved copy.
 
 Build it locally with Python 3.8 or later:
 
