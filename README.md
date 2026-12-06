@@ -15,6 +15,7 @@ so add its raw URL to any tool that reads playerlists.
   lists name it. Those lists come from cheat group membership and shared friends, which is not proof. Tools that act
   on `cheater` alone skip the suspicious accounts.
 - `proof` has one line per source in the form `list`, `list: alias` or `list: alias: group or detail`.
+- An account stays in the list after a source drops it, and keeps that source's last proof line.
 - `last_seen.player_name` is the first alias a source gives. `time` is 0 because the sources give no common time.
 - `file_info.description` starts with the time the list last changed, in UTC.
 
@@ -44,7 +45,8 @@ employees and Steam moderators, keyed by SteamID64:
 | rijin | RijiN `alias.json` entries whose group mentions Valve |
 
 Each run refreshes every alias to the current Steam name through `GetPlayerSummaries`, with the key in the
-`STEAM_API_KEY` repository secret. Without the key the previous aliases are kept.
+`STEAM_API_KEY` repository secret. Without the key the previous aliases are kept. An account stays after a source
+drops it, with that source still listed.
 
 ## Updating
 

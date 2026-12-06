@@ -109,9 +109,19 @@ def main():
                 p["proof"].append(": ".join(filter(None, [name, nick, detail])))
         counts[name] = len(seen)
 
-    players = [players[k] for k in sorted(players)]
     out = Path(a.o)
-    if out.exists() and json.loads(out.read_text(encoding="utf-8")).get("players") == players:
+    old = json.loads(out.read_text(encoding="utf-8")).get("players", []) if out.exists() else []
+    for p in old:
+        cur = players.setdefault(account(p["steamid"]), {"steamid": p["steamid"], "attributes": p["attributes"], "proof": []})
+        listed = {line.split(": ")[0] for line in cur["proof"]}
+        cur["proof"] += [line for line in p["proof"] if line.split(": ")[0] not in listed]
+        if p["attributes"] == ["cheater"]:
+            cur["attributes"] = ["cheater"]
+        if "last_seen" in p:
+            cur.setdefault("last_seen", p["last_seen"])
+
+    players = [players[k] for k in sorted(players)]
+    if old == players:
         print("no change")
         return
     cheaters = sum(p["attributes"] == ["cheater"] for p in players)

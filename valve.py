@@ -41,6 +41,10 @@ def main(cache="cache", out="valve.json"):
         for sid in ids:
             players.setdefault(sid, {"alias": (old.get(sid) or {}).get("alias") or rijin.get(sid) or "", "sources": []})["sources"].append(source)
 
+    for sid, p in old.items():
+        cur = players.setdefault(sid, {"alias": p["alias"], "sources": []})
+        cur["sources"] += [s for s in p["sources"] if s not in cur["sources"]]
+
     key, ids = os.environ.get("STEAM_API_KEY"), sorted(players)
     for i in range(0, len(ids) if key else 0, 100):
         url = f"https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/?key={key}&steamids={','.join(ids[i:i + 100])}"
