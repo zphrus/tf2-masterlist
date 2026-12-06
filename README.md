@@ -1,6 +1,6 @@
 # TF2 cheater masterlist
 
-[`playerlist.masterlist.json`](https://raw.githubusercontent.com/zphrus/tf2-cheater-masterlist/main/playerlist.masterlist.json)
+[`playerlist.masterlist.json`](https://raw.githubusercontent.com/zphrus/tf2-masterlist/main/playerlist.masterlist.json)
 merges 15 public TF2 cheater lists and lists each account once. It is a
 [TF2 Bot Detector playerlist (schema v3)](https://github.com/PazerOP/tf2_bot_detector/blob/master/schemas/v3/playerlist.schema.json),
 so add its raw URL to any tool that reads playerlists.
@@ -29,7 +29,7 @@ so add its raw URL to any tool that reads playerlists.
 
 ## Valve staff and moderators
 
-[`valve.json`](https://raw.githubusercontent.com/zphrus/tf2-cheater-masterlist/main/valve.json) lists Valve
+[`valve.json`](https://raw.githubusercontent.com/zphrus/tf2-masterlist/main/valve.json) lists Valve
 employees and Steam moderators, keyed by SteamID64:
 
 ```json

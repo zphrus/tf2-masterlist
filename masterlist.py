@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 GH = "https://raw.githubusercontent.com/"
-REPO = GH + "zphrus/tf2-cheater-masterlist/main/playerlist.masterlist.json"
+REPO = GH + "zphrus/tf2-masterlist/main/playerlist.masterlist.json"
 SOURCES = [
     ("vorobey-hackerpolice", "playerlist", GH + "AveraFox/Tom/main/playerlist.vorobey-hackerpolice.json"),
     ("naughtylist", "playerlist", GH + "H0xton1337/naughtylist-/main/playerlist.naughtylist.json"),
