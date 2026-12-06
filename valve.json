@@ -1,0 +1,5899 @@
+{
+    "76561197960265729": {
+        "alias": "LarryUmelmahay",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197960265730": {
+        "alias": "alfred",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960265731": {
+        "alias": "EJ",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960265733": {
+        "alias": "alfred",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960265738": {
+        "alias": "Gregori",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees"
+        ]
+    },
+    "76561197960265740": {
+        "alias": "johnc",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197960265743": {
+        "alias": "Taylor Sherman",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steam-mods",
+            "steamdb2-mods",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960265747": {
+        "alias": "lyncho",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197960265749": {
+        "alias": "EricS",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960265752": {
+        "alias": "Tony",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197960265754": {
+        "alias": "Abacus Avenger",
+        "sources": [
+            "valve-group",
+            "valve-employees"
+        ]
+    },
+    "76561197960265767": {
+        "alias": "qs",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960265838": {
+        "alias": "martinooo",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960265916": {
+        "alias": "reuthermonkey",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960268402": {
+        "alias": "calebb",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197960269040": {
+        "alias": "driller",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197960269115": {
+        "alias": "woOoMaan",
+        "sources": [
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960269198": {
+        "alias": "smörgåstårta",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197960274529": {
+        "alias": "omega",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960276219": {
+        "alias": "Shane",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960276281": {
+        "alias": "LordDraco",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960277175": {
+        "alias": "qs",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960277670": {
+        "alias": "Jared",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960287930": {
+        "alias": "Rabscuttle",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197960293516": {
+        "alias": "Hell was full so i'm back",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197960303386": {
+        "alias": "Xenon",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197960313208": {
+        "alias": "SmashT",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197960313394": {
+        "alias": "RosietheRiveter",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960329098": {
+        "alias": "Furyo",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960357189": {
+        "alias": "lotto",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960389850": {
+        "alias": "MichaelC",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197960400882": {
+        "alias": "DarkPenfold",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960402283": {
+        "alias": "Fingers",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197960405535": {
+        "alias": "John",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960423941": {
+        "alias": "☠",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960434622": {
+        "alias": "al",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "community-mods",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960435530": {
+        "alias": "Robin",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960481868": {
+        "alias": "Bubka3",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197960549024": {
+        "alias": "Rudesby",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960549564": {
+        "alias": "Jelly",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960563532": {
+        "alias": "Finol",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197960568847": {
+        "alias": "Yoshiro",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960667971": {
+        "alias": "Dwarden",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197960745991": {
+        "alias": "BuddingMonkey",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197960789988": {
+        "alias": "Smarmy",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197960794555": {
+        "alias": "KillahInstinct",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197960860649": {
+        "alias": "Zoid",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197960951084": {
+        "alias": "smash",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197961013603": {
+        "alias": "ZeroDeluxe",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197961013657": {
+        "alias": "fairtrip",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197961115767": {
+        "alias": "Graham",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197961165065": {
+        "alias": "ttocs",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197961208481": {
+        "alias": "net",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197961218948": {
+        "alias": "erikrobson",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197961273059": {
+        "alias": "tonjohn",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197961298542": {
+        "alias": "Lesmoore",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197961301890": {
+        "alias": "JasonM",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197961315353": {
+        "alias": "shushu",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197961322701": {
+        "alias": "Big Boix LaCroix",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561197961408648": {
+        "alias": "Ultima Virus",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197961418200": {
+        "alias": "Better|Off|Bob",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197961493110": {
+        "alias": "Bram",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197961786669": {
+        "alias": "Janobi",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197961963491": {
+        "alias": "ianskate",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197962090766": {
+        "alias": "Dean",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197962146232": {
+        "alias": "Abacus Avenger",
+        "sources": [
+            "valve-group",
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods",
+            "valve-employees"
+        ]
+    },
+    "76561197962313932": {
+        "alias": "Dave K",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197962413930": {
+        "alias": "Plagman",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197962782189": {
+        "alias": "krispykrem",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197962783665": {
+        "alias": "Mugsy",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197962833771": {
+        "alias": "KellyT",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197962844216": {
+        "alias": "JohnM",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197962872669": {
+        "alias": "OuChTrOnX",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197963135603": {
+        "alias": "Jigokunoinu",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197963156385": {
+        "alias": "yahn",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197963535400": {
+        "alias": "snh",
+        "sources": [
+            "steam-mods"
+        ]
+    },
+    "76561197963997393": {
+        "alias": "nisedd",
+        "sources": [
+            "steamdb2-devs"
+        ]
+    },
+    "76561197964087008": {
+        "alias": "JohnnyDoe",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561197964093969": {
+        "alias": "Matt",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197964165126": {
+        "alias": "MrMooEar",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561197964279229": {
+        "alias": "DarioC",
+        "sources": [
+            "valve-group",
+            "valve-employees"
+        ]
+    },
+    "76561197964568402": {
+        "alias": "animeshnik",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197964620212": {
+        "alias": "liaml",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197964799523": {
+        "alias": "Jaex",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197965239104": {
+        "alias": "Malum",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561197965331056": {
+        "alias": "NoBlackThunder",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197966214443": {
+        "alias": "Skybreaker",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197966460010": {
+        "alias": "Brisck1",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197966465612": {
+        "alias": "chrisegg",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197967144365": {
+        "alias": "LarryUmelmahay",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197967180872": {
+        "alias": "Sadistic Sweety",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197967346751": {
+        "alias": "Sunborn™",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197967377359": {
+        "alias": "Hunny Boo Q",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561197967652039": {
+        "alias": "BurtonJ",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197967653490": {
+        "alias": "Odra",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197967713982": {
+        "alias": "marcs",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197967990561": {
+        "alias": "Jakob",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197968143669": {
+        "alias": "offal",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197968151197": {
+        "alias": "Alfred",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197968152886": {
+        "alias": "mr_sluggo",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197968282875": {
+        "alias": "Gautam",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197968376527": {
+        "alias": "aaron.leiby",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197968459473": {
+        "alias": "Drunken F00l",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197968467409": {
+        "alias": "Sarkie",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197968508560": {
+        "alias": "Morbsexual",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197968573709": {
+        "alias": "psychonic",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197968575517": {
+        "alias": "Chet",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197968636773": {
+        "alias": "JºN",
+        "sources": [
+            "steamdb2-devs"
+        ]
+    },
+    "76561197968694404": {
+        "alias": "Schwindlig [Stefan]",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197968995490": {
+        "alias": "ssh",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197969030977": {
+        "alias": "playerhayter",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197969262523": {
+        "alias": "Brian Jacobson [VALVE]",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197969266938": {
+        "alias": "ChrisC",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197969321754": {
+        "alias": "Spyros",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197969357684": {
+        "alias": "Battleworm",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197969363440": {
+        "alias": "ScottD",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197969393927": {
+        "alias": "Lunchtimemama",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197969400141": {
+        "alias": "Grevenis",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197969518075": {
+        "alias": "Programmer Joe",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197969815248": {
+        "alias": "[DK Krew] Modiga",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197969906725": {
+        "alias": "Firestorm_one",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197969918174": {
+        "alias": "Silicon Vampire",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197970110818": {
+        "alias": "Spawn of Totoro",
+        "sources": [
+            "steamdb2-mods"
+        ]
+    },
+    "76561197970202048": {
+        "alias": "Hwkiller",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197970218004": {
+        "alias": "Satoru",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197970280218": {
+        "alias": "coreyp",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197970282885": {
+        "alias": "jersey72",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197970285523": {
+        "alias": "billvb",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197970323416": {
+        "alias": "TomB",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "community-mods",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197970332080": {
+        "alias": "57",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197970399933": {
+        "alias": "Emmett",
+        "sources": [
+            "rijin"
+        ]
+    },
+    "76561197970432705": {
+        "alias": "Goshawk",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197970530062": {
+        "alias": "p-dub",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197970533489": {
+        "alias": "Lodi",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197970543183": {
+        "alias": "Marzipwned",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197970563925": {
+        "alias": "El Oshcuro",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197970565175": {
+        "alias": "Alden",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197970604574": {
+        "alias": "seanos",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197970685866": {
+        "alias": "red51",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197970828689": {
+        "alias": "ShoHashi",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197970892150": {
+        "alias": "steveK",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197970893024": {
+        "alias": "Kerry",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197970961357": {
+        "alias": "Sierra Oscar",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197970968871": {
+        "alias": "EricTams",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197971025345": {
+        "alias": "Jokermax",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197971049296": {
+        "alias": "Bone Compiler",
+        "sources": [
+            "valve-group",
+            "valve-employees"
+        ]
+    },
+    "76561197971064604": {
+        "alias": "Oso Mako",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197971155734": {
+        "alias": "rotNdude",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197971171988": {
+        "alias": "Grinn",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197971235117": {
+        "alias": "-OrLoK- Слава Україн",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197971306134": {
+        "alias": "TygerTyger",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197971400048": {
+        "alias": "Piggles ULTRAPRO",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197971596380": {
+        "alias": "rickmus",
+        "sources": [
+            "steamdb2-devs"
+        ]
+    },
+    "76561197971689303": {
+        "alias": "Red Eagle LXIX",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197971840544": {
+        "alias": "Kerberos",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197972051441": {
+        "alias": "DoubleD",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197972196250": {
+        "alias": "Jiffy",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197972291076": {
+        "alias": "business news",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197972359858": {
+        "alias": "King Shibby",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197972370889": {
+        "alias": "happyChappy",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197972439467": {
+        "alias": "thedereksmart",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197972491988": {
+        "alias": "Axiom",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees"
+        ]
+    },
+    "76561197972495328": {
+        "alias": "Spitko",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197972563372": {
+        "alias": "Alex V",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197972755855": {
+        "alias": "Wolfcop",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197972892924": {
+        "alias": "Blinxx",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197972903621": {
+        "alias": "Brett",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197972906607": {
+        "alias": "JustJeff",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197974305710": {
+        "alias": "BerntA",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197974331821": {
+        "alias": "synchromesh",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197974593417": {
+        "alias": "Mr. Hoten",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197974718139": {
+        "alias": "Kaldorei",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197974807412": {
+        "alias": "jasonb",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197974820782": {
+        "alias": "FuzzDad",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197974907534": {
+        "alias": "Kenny",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197975593810": {
+        "alias": "randy",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197975619619": {
+        "alias": "Biohazard",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197975664861": {
+        "alias": "Arctic Ice",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197975724041": {
+        "alias": "ariel",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197975914763": {
+        "alias": "Wolpaw",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197976002117": {
+        "alias": "fidelio",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197976307169": {
+        "alias": "Nikita",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197976421844": {
+        "alias": "Shidan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197976438826": {
+        "alias": "redline",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197976490100": {
+        "alias": "Euryidium [Last Bastion Studios]",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197976511515": {
+        "alias": "Shadow Knight",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197976570045": {
+        "alias": "BloodMalice",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197977977512": {
+        "alias": "TheMG",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197978022608": {
+        "alias": "Gale",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197978027217": {
+        "alias": "NathanKell",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561197978136978": {
+        "alias": "Tito Shivan",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197978236369": {
+        "alias": "jason",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197978266558": {
+        "alias": "PersonGuy",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197978290786": {
+        "alias": "Teellox",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197978387772": {
+        "alias": "AlenL",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197978621846": {
+        "alias": "Wilsonam",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197978744346": {
+        "alias": "Snake [日本あアｱＡ]",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197978854252": {
+        "alias": "wade",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197978965827": {
+        "alias": "donald23",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197979082126": {
+        "alias": "Ricardo",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197979136372": {
+        "alias": "Pathborn",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197979187556": {
+        "alias": "StupidRatCreature",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197979544532": {
+        "alias": "Hicks_206",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197979992743": {
+        "alias": "[*RO*]Phorce_Phed",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197980238112": {
+        "alias": "Tim",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197980258575": {
+        "alias": "JacobU",
+        "sources": [
+            "valve-group",
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197980482295": {
+        "alias": "KhaZ",
+        "sources": [
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197980514952": {
+        "alias": "=.KoG.= Kosmos",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197980632230": {
+        "alias": "Derrick",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197980647317": {
+        "alias": "ManuTOO",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197980865448": {
+        "alias": "Joe Prime",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197981291930": {
+        "alias": "andreGi4NT",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197981702609": {
+        "alias": "_veleron",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197982227246": {
+        "alias": "Akk-Akk",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197982259188": {
+        "alias": "atomic boom",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197982261816": {
+        "alias": "EniyanDudu",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197982460133": {
+        "alias": "Miltman",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197982850985": {
+        "alias": "Igniuss~",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197983103913": {
+        "alias": "ClemF",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561197983311154": {
+        "alias": "Torsten Zabka",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197983819387": {
+        "alias": "mrasky",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197984212648": {
+        "alias": "andyn",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197984437106": {
+        "alias": "burt_reynolds",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197984447638": {
+        "alias": "Razlopikos",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197984751122": {
+        "alias": "Chris_D",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197984929530": {
+        "alias": "Baron Bearly",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561197984981409": {
+        "alias": "Vitaliy",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "rijin"
+        ]
+    },
+    "76561197985130967": {
+        "alias": "ManHands",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197985454791": {
+        "alias": "mike",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197985557626": {
+        "alias": "Ash",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197985590840": {
+        "alias": "TeedP",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197985607672": {
+        "alias": "jmccaskey",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197985627266": {
+        "alias": "simple",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197985993448": {
+        "alias": "varzed",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197986183863": {
+        "alias": "Sgt. Shishkebab",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197986722837": {
+        "alias": "kaashy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197986943540": {
+        "alias": "Gabe",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197987090062": {
+        "alias": "Heffebaycay",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197987393094": {
+        "alias": "nickm",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197988042654": {
+        "alias": "SZ",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561197988129936": {
+        "alias": "Khan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197988536673": {
+        "alias": "Klace",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197988741929": {
+        "alias": "smash",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197988745128": {
+        "alias": "Thristhart",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197989317007": {
+        "alias": "Mjr. Depression",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197989365420": {
+        "alias": "Kuba_PlayWay",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197989409345": {
+        "alias": "Unmutual",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197989577350": {
+        "alias": "augusta",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197989691509": {
+        "alias": "KillahInstinct",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197989728462": {
+        "alias": "Jill",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197989767953": {
+        "alias": "AniCator",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197989808853": {
+        "alias": "Tejeev",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197989833880": {
+        "alias": "Christen",
+        "sources": [
+            "rijin"
+        ]
+    },
+    "76561197990387777": {
+        "alias": "Matthew",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197990528208": {
+        "alias": "Antipop",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197991157076": {
+        "alias": "MikeD",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197991298608": {
+        "alias": "Melissa",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197991309614": {
+        "alias": "Ilya",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197991390878": {
+        "alias": "81",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197991422384": {
+        "alias": "Yamaha",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197991564203": {
+        "alias": "derrickb",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197991751968": {
+        "alias": "pcoradio",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197991899002": {
+        "alias": "AciD",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods",
+            "valve-employees"
+        ]
+    },
+    "76561197992169608": {
+        "alias": "bri.keane",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197992219796": {
+        "alias": "boyd",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197992309344": {
+        "alias": "R4to0",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197992467988": {
+        "alias": "...",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197992637080": {
+        "alias": "MmmmWaffles",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197992681877": {
+        "alias": "Kasstrator",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197992902568": {
+        "alias": "Greenfields",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197992997577": {
+        "alias": "⁯⁯mikeblas",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197993032363": {
+        "alias": "daVinci1980",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197993060890": {
+        "alias": "Garbage Day!",
+        "sources": [
+            "valve-group",
+            "steam-mods",
+            "steamdb2-mods",
+            "rijin"
+        ]
+    },
+    "76561197993118744": {
+        "alias": "Nina",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197993329385": {
+        "alias": "Acquired Taste",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197993404877": {
+        "alias": "Nephrone",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197993596757": {
+        "alias": "Lukasz",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197993626944": {
+        "alias": "Myseria",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197993829757": {
+        "alias": "Gerula",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197993889991": {
+        "alias": "cyanic",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197994451612": {
+        "alias": "Aurelia",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197994632741": {
+        "alias": "Burthon of Dronti",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods",
+            "valve-employees"
+        ]
+    },
+    "76561197994669656": {
+        "alias": "The Nerdsmith",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197994834993": {
+        "alias": "[EUG] MadMat",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197994871291": {
+        "alias": "T_Vidotto",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561197994942916": {
+        "alias": "Skarmo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197995010660": {
+        "alias": "rich",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197995010830": {
+        "alias": "Veloci",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197995062119": {
+        "alias": "CokeMan",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561197995138062": {
+        "alias": "Linnun",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197995210656": {
+        "alias": "Volodesi",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197995348267": {
+        "alias": "Bizz (Blueberry IV)",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561197995537167": {
+        "alias": "Saxxon",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197995557785": {
+        "alias": "Bank",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197995776067": {
+        "alias": "Snapshot",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561197995806465": {
+        "alias": "Mr. Darkness",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197996448297": {
+        "alias": "matt",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197996456215": {
+        "alias": "Val",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197997106251": {
+        "alias": "SimonTookie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197997296694": {
+        "alias": "Marty Landau",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197997728531": {
+        "alias": "Kutta",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561197998465267": {
+        "alias": "Tabajara",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197998511283": {
+        "alias": "slouken",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197998596038": {
+        "alias": "Devmon",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197999000345": {
+        "alias": "Bronstar",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561197999173289": {
+        "alias": "Puddy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197999595641": {
+        "alias": "Vinyl Mix",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197999825207": {
+        "alias": "MaxL",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561197999858467": {
+        "alias": "Drew",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561197999920789": {
+        "alias": "Rayvolution",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198000048033": {
+        "alias": "p0sixkillah",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198000175595": {
+        "alias": "Binder",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs"
+        ]
+    },
+    "76561198000613142": {
+        "alias": "ryani",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198000613320": {
+        "alias": "Fishcakes",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198001030715": {
+        "alias": "lakulish",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198001033415": {
+        "alias": "Fish-E",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561198001549544": {
+        "alias": "shambles",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198001650122": {
+        "alias": "Portponky",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198002118002": {
+        "alias": "cappy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198002151236": {
+        "alias": "sonic_iconic",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "rijin"
+        ]
+    },
+    "76561198002336642": {
+        "alias": "Mikfail",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198002402082": {
+        "alias": "EverN00b",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198002413878": {
+        "alias": "codeFiend",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198002423550": {
+        "alias": "sergiy",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198002648706": {
+        "alias": "Ashley",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198002918090": {
+        "alias": "Peteski",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198002965952": {
+        "alias": "Grampus",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198003102590": {
+        "alias": "Qfasa",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198003204775": {
+        "alias": "Toge",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198003247396": {
+        "alias": "PRAET0R1AN™",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198003417858": {
+        "alias": "Keplegrob",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198004089306": {
+        "alias": "thaddaddy",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198004520862": {
+        "alias": "Apex",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198004772859": {
+        "alias": "Verbalhammer",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198004986211": {
+        "alias": "@x3L",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198005028443": {
+        "alias": "Alex",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198005121830": {
+        "alias": "Deltigre",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198005342326": {
+        "alias": "BakChoi",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198005731671": {
+        "alias": "Romy",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198006699402": {
+        "alias": "Dinohtar",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198006883203": {
+        "alias": "DiRtY",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198007226198": {
+        "alias": "Lato",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198007267873": {
+        "alias": "Omen3608",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198007433570": {
+        "alias": "=(e)= Lemonater47",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198007564658": {
+        "alias": "RabbiLoWang",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561198007657496": {
+        "alias": "Liz",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198007695232": {
+        "alias": "Weaverbird",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steam-mods",
+            "steamdb2-mods",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198007696304": {
+        "alias": "Moe",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198007705538": {
+        "alias": "blinky",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198007919090": {
+        "alias": "Freddy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198008018915": {
+        "alias": "janepylo",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198008216743": {
+        "alias": "BurdenJ",
+        "sources": [
+            "steam-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561198008217263": {
+        "alias": "ChadW",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198008628796": {
+        "alias": "Ferox",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198009104118": {
+        "alias": "THISaint",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198009355955": {
+        "alias": "Kalvothe",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198009740921": {
+        "alias": "Survivalist",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198010048424": {
+        "alias": "Oli",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198010062752": {
+        "alias": "greuben",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198010168695": {
+        "alias": "Flanimal",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198010565172": {
+        "alias": "SamBC",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198010615256": {
+        "alias": "lylat",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198010785108": {
+        "alias": "Netheos",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198011062689": {
+        "alias": "afarnsworth",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198011246300": {
+        "alias": "ak",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198011318271": {
+        "alias": "Khatie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198011361633": {
+        "alias": "Alan Tutorial",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198011362828": {
+        "alias": "Fox",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561198012034243": {
+        "alias": "Teiresius",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198012148855": {
+        "alias": "Vatyx",
+        "sources": [
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198012604418": {
+        "alias": "Krokben",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198013585399": {
+        "alias": "",
+        "sources": [
+            "steamdb2-mods"
+        ]
+    },
+    "76561198013974223": {
+        "alias": "FormlessBlackVoid",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198013996996": {
+        "alias": "Nemjen",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198014096053": {
+        "alias": "Peanits",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198014182596": {
+        "alias": "AC",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198014254115": {
+        "alias": "IceFrog",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "rijin"
+        ]
+    },
+    "76561198014447383": {
+        "alias": "JaeLee [Developer]",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198014528183": {
+        "alias": "Kryzoid",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198014646169": {
+        "alias": "Bada-Bing-Bada-Boom",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198014667995": {
+        "alias": "Murf",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198014674983": {
+        "alias": "Loomer",
+        "sources": [
+            "valve-group",
+            "steam-mods",
+            "steamdb2-mods",
+            "rijin"
+        ]
+    },
+    "76561198015140861": {
+        "alias": "Milk Plush",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198015158492": {
+        "alias": "Mr. Lou Merr",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198015163429": {
+        "alias": "SolidMemo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198015260835": {
+        "alias": "metalman123456123",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198015264618": {
+        "alias": "Alchameth",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198015340099": {
+        "alias": "withered",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198015999740": {
+        "alias": "Maloneski",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198016352617": {
+        "alias": "AlexanderM",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198016497607": {
+        "alias": "Monster Sandvich",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198016865355": {
+        "alias": "Tiberius",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198017108254": {
+        "alias": "mollygos",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198017460428": {
+        "alias": "Avain",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198018057792": {
+        "alias": "Tootsie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198018064800": {
+        "alias": "Lawrence",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198018860610": {
+        "alias": "Hentai",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198019053514": {
+        "alias": "KorDen",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198019132239": {
+        "alias": "[x] Mel_ok",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198020214388": {
+        "alias": "qrsONE",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198020275445": {
+        "alias": "Avi the Raccoon Enjoyer",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198020812086": {
+        "alias": "Juzi the Goose Shark",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198021462943": {
+        "alias": "Aven",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198021903231": {
+        "alias": "Keks",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198022094689": {
+        "alias": "Molly",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198022135682": {
+        "alias": "Allozorro",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198022215565": {
+        "alias": "Poerkie (Killer Kitten)",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198022425394": {
+        "alias": "HanziQ",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198023164239": {
+        "alias": "Alf Tupper",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198023506377": {
+        "alias": "Solar_Dust",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198023927828": {
+        "alias": "Random",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198024119021": {
+        "alias": "L4D2_DEV_1",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119077": {
+        "alias": "L4D2_DEV_2 (Kerry)",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119145": {
+        "alias": "L4D2_DEV_3",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119167": {
+        "alias": "L4D2_DEV_4",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119209": {
+        "alias": "L4D2_DEV_6 (Kris)",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119233": {
+        "alias": "L4D2_DEV_7",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119271": {
+        "alias": "L4D2_DEV_9",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024119297": {
+        "alias": "L4D2_DEV_10",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024149372": {
+        "alias": "L4D2_DEV_5 (Matt)",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198024149438": {
+        "alias": "L4D2_DEV_8",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024187698": {
+        "alias": "Solo",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024402255": {
+        "alias": "Christen",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198024468167": {
+        "alias": "Moneyball",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561198024663618": {
+        "alias": "DOG",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198024691144": {
+        "alias": "Toplessgun",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198024934687": {
+        "alias": "Adam",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198025026457": {
+        "alias": "PicSoul",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198025044069": {
+        "alias": "Denekrid",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198025051816": {
+        "alias": "Moskeeto",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198025064924": {
+        "alias": "mojorara",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198025468274": {
+        "alias": "ironjaiden",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198025614089": {
+        "alias": "t2003Lynn",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198025634475": {
+        "alias": "Nekusar",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198026595068": {
+        "alias": "Laptop",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198026718939": {
+        "alias": "quickER 🛠",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198026904882": {
+        "alias": "Solo",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198027214426": {
+        "alias": "Peace|Of Mind ✌",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198027740377": {
+        "alias": "Shepard",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198027744149": {
+        "alias": "markus.arvidsson",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198028024321": {
+        "alias": "spire gorl",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198028025765": {
+        "alias": "M-Dog",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198028537713": {
+        "alias": "Rayman1103",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198028573551": {
+        "alias": "the gish",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198030604098": {
+        "alias": "★°ᘛ~СефСвіт~ᘚ°★",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198031086704": {
+        "alias": "Hatsune Neko Gaming",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198031310823": {
+        "alias": "Montezuma",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198031853683": {
+        "alias": "Dodo Sandvich",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198032255365": {
+        "alias": "Kimiko",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198032490515": {
+        "alias": "ZooM",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198032822778": {
+        "alias": "Checks",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198033146086": {
+        "alias": "",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198034125788": {
+        "alias": "Shoppa",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198034457937": {
+        "alias": "Fran-war",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198034808425": {
+        "alias": "alden_test2",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198035001517": {
+        "alias": "Mundungus",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198035150780": {
+        "alias": "󠁳",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198035286712": {
+        "alias": "Keith",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198035288254": {
+        "alias": "sussy baka",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198035422241": {
+        "alias": "scottlu",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198035958077": {
+        "alias": "Magickmaster",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198035971692": {
+        "alias": "shroud",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198036122881": {
+        "alias": "Sheepy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198036496847": {
+        "alias": "RecalledDread",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198036759436": {
+        "alias": "Jason",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198036913483": {
+        "alias": "shirafaye",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198037075467": {
+        "alias": "jmccaskey",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198038609601": {
+        "alias": "Aizeyu",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198038993952": {
+        "alias": "Taelyn",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198040013516": {
+        "alias": "berdyev",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198040445104": {
+        "alias": "Calcifer",
+        "sources": [
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198040701915": {
+        "alias": "Wake Kugan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198040792906": {
+        "alias": "小魚",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198040900440": {
+        "alias": "smeehrrr",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198041674781": {
+        "alias": "CrystalRoff",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198041679481": {
+        "alias": "Oxy949",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198041710321": {
+        "alias": "J Bot",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198041792637": {
+        "alias": "SapphireMH",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198042029900": {
+        "alias": "IamNic",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198042626325": {
+        "alias": "Ward",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198042665686": {
+        "alias": "krAnk0r",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "rijin"
+        ]
+    },
+    "76561198043532513": {
+        "alias": "antigravities",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198043656028": {
+        "alias": "FletcherDunnValve",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198044595610": {
+        "alias": "HungS0l0",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198045319021": {
+        "alias": "Faded ♥",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198045350370": {
+        "alias": "Owlchemy Labs",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198045397204": {
+        "alias": "BattleRabbit",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198045677467": {
+        "alias": "Alden",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198046316378": {
+        "alias": "terrvik",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198046379753": {
+        "alias": "And",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198046576206": {
+        "alias": "K3YJ3N",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198046920850": {
+        "alias": "mww444",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198046983615": {
+        "alias": "Developer",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198047099472": {
+        "alias": "philipla",
+        "sources": [
+            "steamdb2-devs"
+        ]
+    },
+    "76561198047817884": {
+        "alias": "Kristian",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198047988923": {
+        "alias": "T",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198048142353": {
+        "alias": "Stoic Fanboy",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198048263607": {
+        "alias": "Mr. Mario Kart",
+        "sources": [
+            "valve-group",
+            "valve-news"
+        ]
+    },
+    "76561198048619164": {
+        "alias": "Invader Skoodge",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198048727417": {
+        "alias": "Markus",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198049011277": {
+        "alias": "Vikali",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198049303056": {
+        "alias": "Aeronwen",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198049362026": {
+        "alias": "COMPLEX",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198049468229": {
+        "alias": "FANTOM",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198049584723": {
+        "alias": "Alaric von Teplitz",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198050594319": {
+        "alias": "Bay",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198050715070": {
+        "alias": "resky",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198051124559": {
+        "alias": "Liebpferd",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198051609430": {
+        "alias": "Artemis of Dust",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198052397694": {
+        "alias": "Brainsloth",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198053398526": {
+        "alias": "Max",
+        "sources": [
+            "steam-mods",
+            "community-mods",
+            "steamdb2-mods"
+        ]
+    },
+    "76561198053546821": {
+        "alias": "Hemulin varjo",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198053731229": {
+        "alias": "Speechless",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198054044304": {
+        "alias": "cyceratops",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198054073580": {
+        "alias": "Kurtis",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198054587628": {
+        "alias": "Engagement Farmer",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198054678491": {
+        "alias": "mic",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198055240106": {
+        "alias": "fitte samler",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198055802307": {
+        "alias": "Toni 'Bō' Jones",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198056817892": {
+        "alias": "NinjaCat",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198057071041": {
+        "alias": "JeffC",
+        "sources": [
+            "rijin"
+        ]
+    },
+    "76561198057387218": {
+        "alias": "martino",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198058277751": {
+        "alias": "Naao",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198058528666": {
+        "alias": "TheDonWan",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198058776358": {
+        "alias": "Baty Alquawen",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198058785399": {
+        "alias": "Commander Fluffles",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198059099092": {
+        "alias": "Maxie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198059223364": {
+        "alias": "Blue",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198059343190": {
+        "alias": "monkPie",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198059694970": {
+        "alias": "Carlos",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198060668058": {
+        "alias": "kassidy",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198060893337": {
+        "alias": "Debby Saurus",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198062070309": {
+        "alias": "popdog",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198062125817": {
+        "alias": "",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198062288127": {
+        "alias": "Ryuu",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198062481765": {
+        "alias": "etecoon3",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561198063543351": {
+        "alias": "kassidybuild",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198063860690": {
+        "alias": "Reiður",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198064203954": {
+        "alias": "Clyde",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198065109357": {
+        "alias": "lleftyy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198065113275": {
+        "alias": "Elite911",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198065173796": {
+        "alias": "Arc",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198065869227": {
+        "alias": "LuckySara",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198065986114": {
+        "alias": "Shiva Vyre",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198066170681": {
+        "alias": "Pacifist",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198066192478": {
+        "alias": "Kae",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198066310618": {
+        "alias": "Revalopod",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198067006405": {
+        "alias": "brixystix",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198067204391": {
+        "alias": "pān dān",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198067337566": {
+        "alias": "PDK",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198067667552": {
+        "alias": "Alex Rainbow",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198068030907": {
+        "alias": "Moose Sandwich",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs"
+        ]
+    },
+    "76561198068821146": {
+        "alias": "Shinigami",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198069465339": {
+        "alias": "lusterly",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198070896993": {
+        "alias": "RangerSop",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198070905674": {
+        "alias": "Les",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198071115030": {
+        "alias": "Sy1v",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198071467683": {
+        "alias": "prevent ت",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198071493110": {
+        "alias": "clairvoyant",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198072204952": {
+        "alias": "mjs^",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198072243069": {
+        "alias": "Daniel Jennings",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198072330588": {
+        "alias": "DanielJ",
+        "sources": [
+            "valve-group",
+            "steamdb2-devs",
+            "rijin"
+        ]
+    },
+    "76561198072641873": {
+        "alias": "BoFHay",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198073160147": {
+        "alias": "Ragusa",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198073518818": {
+        "alias": "Jerryn",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198074139833": {
+        "alias": "Hex: NootNoot",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198074191258": {
+        "alias": "Tom",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198074940234": {
+        "alias": "dee",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198075635632": {
+        "alias": "[Fatshark]LiVam 👽",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198075675222": {
+        "alias": "drewb🐧",
+        "sources": [
+            "steamdb2-devs"
+        ]
+    },
+    "76561198076175631": {
+        "alias": "Volumnia",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198076710053": {
+        "alias": "local god",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198077457911": {
+        "alias": "jaggo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198078021748": {
+        "alias": "VHW_2",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198078024435": {
+        "alias": "AustinP",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198078035812": {
+        "alias": "bartleby28",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198078228212": {
+        "alias": "montyg",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198078312338": {
+        "alias": "Cosmo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198078812863": {
+        "alias": "EmethSAS",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198079955761": {
+        "alias": "GrittyEnergy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198080174103": {
+        "alias": "garretb",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198080912220": {
+        "alias": "Headcrab Pandemic",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198081357421": {
+        "alias": "BBK",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198082466535": {
+        "alias": "Credipede",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198082857351": {
+        "alias": "CS2 Official",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198083019376": {
+        "alias": "Nightweaver",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198083189557": {
+        "alias": "TheDarkDescent",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198083228609": {
+        "alias": "TomG",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198083807636": {
+        "alias": "ST_Team",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198083927079": {
+        "alias": "b.stolk",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198084680569": {
+        "alias": "Maximus.ez",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198085177245": {
+        "alias": "Valve Artists",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198085756306": {
+        "alias": "Alex Monamochamuch",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198086470640": {
+        "alias": "DarkSamus",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198086711481": {
+        "alias": "Daneii",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198087246319": {
+        "alias": "chippy",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198087387569": {
+        "alias": "Harmansavuran",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198087518785": {
+        "alias": "🆂tartup🆃im",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198088081180": {
+        "alias": "Pierre-Loup",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198089020397": {
+        "alias": "Forever shine on",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198090269208": {
+        "alias": "Dota Workshop",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198090691972": {
+        "alias": "Morty",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198091150350": {
+        "alias": "Klei-JoeW",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198092412249": {
+        "alias": "awesome name",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198093185405": {
+        "alias": "guurgle",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198093408953": {
+        "alias": "Danton",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198095775678": {
+        "alias": "Draconifors",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198096195929": {
+        "alias": "↑↑↓↓←→←→ BA",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198096645159": {
+        "alias": "Bandit58",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198096992019": {
+        "alias": "Jay",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198097547947": {
+        "alias": "Mr Ash",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198098441676": {
+        "alias": "AceHangman",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198098826457": {
+        "alias": "indieCatapult",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198099137158": {
+        "alias": "nodehappy",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198099294972": {
+        "alias": "KAT",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561198099441348": {
+        "alias": "Rowan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198099775662": {
+        "alias": "Jeff Hill",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198099974010": {
+        "alias": "ABI TALENT",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198100468893": {
+        "alias": "Nighthawk",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198100602567": {
+        "alias": "Trufas",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198101440205": {
+        "alias": "Amin",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198103065547": {
+        "alias": "Blitzkrieg Wulf",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198104867238": {
+        "alias": "Creekie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198105279882": {
+        "alias": "River",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198105633837": {
+        "alias": "kcline",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198106284854": {
+        "alias": "pgriffais",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198106945773": {
+        "alias": "CoaguCo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198107908697": {
+        "alias": "Gira",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198108488052": {
+        "alias": "Filtees",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198109437065": {
+        "alias": "benj",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198110348694": {
+        "alias": "sekaiproject",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198110647879": {
+        "alias": "Élan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198113785700": {
+        "alias": "Neerhos",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198113964952": {
+        "alias": "Emilyk",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198114108854": {
+        "alias": "Baum",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198114561718": {
+        "alias": "Glizzy",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198118243116": {
+        "alias": "alexander_",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198119533544": {
+        "alias": "=SM= Mr. Kit",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198120361085": {
+        "alias": "Vertica1",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198120741668": {
+        "alias": "Futrex [ImperiumServers.gg]",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198121193197": {
+        "alias": "Devero",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198122216441": {
+        "alias": "Funcom Community",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198122297054": {
+        "alias": "[Free]SWARM//TUFFA",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198127113329": {
+        "alias": "Ryu",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198127558066": {
+        "alias": "Stincky",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198131186854": {
+        "alias": "torkrog.scu",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198134569938": {
+        "alias": "SilkySullivan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198135833552": {
+        "alias": "SeanJ @ Valve",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198136526155": {
+        "alias": "ArcaSurf",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198136666567": {
+        "alias": "simonne",
+        "sources": [
+            "valve-group",
+            "valve-news",
+            "rijin"
+        ]
+    },
+    "76561198136948483": {
+        "alias": "lex",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198138517733": {
+        "alias": "Eimo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198138898344": {
+        "alias": "[Fatshark] Cee",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198140057413": {
+        "alias": "NewHopeGames",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198140059392": {
+        "alias": "Amazinite",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198140935475": {
+        "alias": "davidw",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198141555021": {
+        "alias": "Vorfidus",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198141693530": {
+        "alias": "aly",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198142127093": {
+        "alias": "Melcom",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198142177354": {
+        "alias": "Reto.Circinus",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198142214311": {
+        "alias": "TLM.Gargamel",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198142281819": {
+        "alias": "April_Marie13",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198147337306": {
+        "alias": "Major",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198149723466": {
+        "alias": "WellEnt",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198150491856": {
+        "alias": "76561198150491856",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198150639692": {
+        "alias": "pig",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198151558243": {
+        "alias": "© | RoboDanjal",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198151794162": {
+        "alias": "Val",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198151901386": {
+        "alias": "aaronl",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198152109175": {
+        "alias": "im muffin its muffin time",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198152235572": {
+        "alias": "GewoonRobbie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198154182077": {
+        "alias": "1david25",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198154484213": {
+        "alias": "Anonymous Helper",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198154841900": {
+        "alias": "Frostbite",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198156029112": {
+        "alias": "Mr. G",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198156741278": {
+        "alias": "Shini",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198164209816": {
+        "alias": "nothing_cool",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198164544130": {
+        "alias": "Hayden",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198166130601": {
+        "alias": "Unicorn Princess",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198166827219": {
+        "alias": "Sinopia",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198169309343": {
+        "alias": "H0ss",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198173886386": {
+        "alias": "Café de Joey",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198177176617": {
+        "alias": "newtieqtie",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198177371209": {
+        "alias": "RedFox",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198180295293": {
+        "alias": "Pigeon",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198185179523": {
+        "alias": "razzartvisual",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198186792997": {
+        "alias": "nasKo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198187439478": {
+        "alias": "bananamancer",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198196726562": {
+        "alias": "Luna",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198197340465": {
+        "alias": "Rebellion Community",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198198282850": {
+        "alias": "Dota 2 Official",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198199180179": {
+        "alias": "Munin",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198211001579": {
+        "alias": "HSLFBIWBKOITM",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198213106087": {
+        "alias": "76561193918138791",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198213469653": {
+        "alias": "Astra",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198213844527": {
+        "alias": "Segoaban_Daedalic",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198217209175": {
+        "alias": "Sn3k",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198217501536": {
+        "alias": "•CAXAPEXAC•",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198217679281": {
+        "alias": "DDT | Alpha",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198221176552": {
+        "alias": "BrettC Frontier",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198221393396": {
+        "alias": "!eu",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198226485216": {
+        "alias": "Dota 2",
+        "sources": [
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198227129276": {
+        "alias": "SOFF Games",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198229291124": {
+        "alias": "JustinE",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198233056492": {
+        "alias": "Zeokage",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198233528940": {
+        "alias": "Valentine",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198238350062": {
+        "alias": "Dark Dev 2",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198239571404": {
+        "alias": "daria",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198240927156": {
+        "alias": "ätherische Eule",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198244964232": {
+        "alias": "Valkeala Software",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198254319231": {
+        "alias": "redhookjohn",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198255947670": {
+        "alias": "davevillz",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198256091807": {
+        "alias": "Volodesi",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198256131015": {
+        "alias": "DL_Courtney",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198258962074": {
+        "alias": "Deski_",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198261314581": {
+        "alias": "j_slo",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198263786141": {
+        "alias": "AdamK",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198264031608": {
+        "alias": "jonp",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198265302047": {
+        "alias": "[CM] Pepper",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198270967272": {
+        "alias": "Jen",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198270968123": {
+        "alias": "Panda",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198272717648": {
+        "alias": "Keep it spirt",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198273270854": {
+        "alias": "",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198275284315": {
+        "alias": "Jay",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198276081209": {
+        "alias": "Jonno",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198278387797": {
+        "alias": "musicwarsempire",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198287159319": {
+        "alias": "Sgt. Curly",
+        "sources": [
+            "valve-group"
+        ]
+    },
+    "76561198288345817": {
+        "alias": "Mike (+7 Software)",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198288977529": {
+        "alias": "Erik.P",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198290573222": {
+        "alias": "ImaginationOverflow",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198291617386": {
+        "alias": "Kit_Gersen",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198291623794": {
+        "alias": "Harmoniabot",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198292231857": {
+        "alias": "gqycloud",
+        "sources": [
+            "rijin"
+        ]
+    },
+    "76561198294396186": {
+        "alias": "DeadMan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198296480037": {
+        "alias": "Ben (SideFX)",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198296966801": {
+        "alias": "Kevin Ryan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198301309149": {
+        "alias": "TGA Entertainment",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198302566477": {
+        "alias": "jwmucha",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198307941484": {
+        "alias": "Zephyo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198310214942": {
+        "alias": "Jens Erik (Community Manager)",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198310371796": {
+        "alias": "( Bu Sefer Üfle) / Beni Cavit",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198312547885": {
+        "alias": "leftofnever",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198312590723": {
+        "alias": "Old Fat Munky",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198313927018": {
+        "alias": "Kaunitz",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198317891370": {
+        "alias": "resibik",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198321452086": {
+        "alias": "AR admin only",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198336925011": {
+        "alias": "Frittata",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198337188057": {
+        "alias": "Christopher Wulf",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198337360585": {
+        "alias": "MaXStyler [WG]",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198339251368": {
+        "alias": "Karabas_Studio",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198340437224": {
+        "alias": "",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198343860118": {
+        "alias": "Lou",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198343940295": {
+        "alias": "UbiJurassic",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198348605451": {
+        "alias": "Nordic Trolls",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198348711414": {
+        "alias": "Adils @ Valve",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-news",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198349709834": {
+        "alias": "EW_Stefan [Community Manager]",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198350560967": {
+        "alias": "R.E. Towers",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198352010823": {
+        "alias": "Horsejoke",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198356589515": {
+        "alias": "Blexus Falconer",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198363494692": {
+        "alias": "Spynosaur",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198367048265": {
+        "alias": "LilTrashPanda",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198369649027": {
+        "alias": "HeatherG",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198371751346": {
+        "alias": "Event Horizon",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198372148717": {
+        "alias": "derise",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198372949126": {
+        "alias": "Warface",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198374736282": {
+        "alias": "OtherJeff",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198375140868": {
+        "alias": "CM Serenity",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198382122884": {
+        "alias": "bu bu mi lagno",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198393844333": {
+        "alias": "Blog Official",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198400805984": {
+        "alias": "A n n a",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198403969934": {
+        "alias": "Demigon",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198404082287": {
+        "alias": "",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198409550159": {
+        "alias": "Dragonet",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198415279136": {
+        "alias": "Jimmi-Leonard",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198426616265": {
+        "alias": "varkinis",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198431818525": {
+        "alias": "WC_Eli",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198434829252": {
+        "alias": "Bnko",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198435490656": {
+        "alias": "WG_mngmnt",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198438289006": {
+        "alias": "ivanm",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198439876783": {
+        "alias": "Jbnn_",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198450401134": {
+        "alias": "yazana",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198450421080": {
+        "alias": "Shank the Tank",
+        "sources": [
+            "valve-group",
+            "rijin"
+        ]
+    },
+    "76561198451127273": {
+        "alias": "ZMan",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198452053414": {
+        "alias": "SirWestmire",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198452899854": {
+        "alias": "adils_viewer1",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198751868194": {
+        "alias": "brianlev",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561198802256302": {
+        "alias": "Rey Skywalker",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198817107308": {
+        "alias": "Samson | Beam Team Games PR",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198833054485": {
+        "alias": "󠁳⁧⁧ N1ghT",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198846285573": {
+        "alias": "Kobret",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561198859895108": {
+        "alias": "Drew Gottlieb",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198870432598": {
+        "alias": "Significant Otter",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198870775610": {
+        "alias": "Cptsmax",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198873502276": {
+        "alias": "Dennis G",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561198874054832": {
+        "alias": "JessicaJSK",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198881414204": {
+        "alias": "[retired] ex-Admiral",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198913388547": {
+        "alias": "jojo",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198927507290": {
+        "alias": "GSG - Jacob",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198938334651": {
+        "alias": "PDX_Moderator_2",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198963127805": {
+        "alias": "Index Controller Team",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198965919037": {
+        "alias": "evan.fletcher42",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198966950608": {
+        "alias": "ichirol",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198967346694": {
+        "alias": "charlesl",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198973062365": {
+        "alias": "yoyod",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561198976679037": {
+        "alias": "brockj_valve",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561198979101511": {
+        "alias": "akima",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561198985183773": {
+        "alias": "christianm",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199002864824": {
+        "alias": "leo",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199002929972": {
+        "alias": "Bee Craig",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199020521906": {
+        "alias": "ttimo",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199022293871": {
+        "alias": "Yosef",
+        "sources": [
+            "valve-group",
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199040187169": {
+        "alias": "Half-Life: Alyx Team",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561199043975533": {
+        "alias": "Tulip",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561199078391655": {
+        "alias": "ChrillBill",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199079623074": {
+        "alias": "Lisa 莉莎 WOWS",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199087803912": {
+        "alias": "bobb",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199089249923": {
+        "alias": "aubreyh",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199090326330": {
+        "alias": "biscuits",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561199094829145": {
+        "alias": "lakulisha",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199113010392": {
+        "alias": "kyled",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199113026265": {
+        "alias": "mcjohn",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199113044801": {
+        "alias": "nathanielb",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199113134746": {
+        "alias": "JohoroAdmin",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199113166409": {
+        "alias": "Ricky",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199113204258": {
+        "alias": "seapunkcaptain",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561199113498441": {
+        "alias": "augusta",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199113539023": {
+        "alias": "Small Americano",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199114963316": {
+        "alias": "Lawrence",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199116514547": {
+        "alias": "quintind",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199118553400": {
+        "alias": "markw",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199119053960": {
+        "alias": "ericl_*****",
+        "sources": [
+            "valve-badge",
+            "valve-news"
+        ]
+    },
+    "76561199136693231": {
+        "alias": "smallm",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561199144449036": {
+        "alias": "mirandac",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199145008237": {
+        "alias": "EddieA",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199149854583": {
+        "alias": "S!AY3R 1337",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561199152884782": {
+        "alias": "dhabih",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199163993853": {
+        "alias": "nathan",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199167332209": {
+        "alias": "ross_rebellion",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199181174636": {
+        "alias": "jaypinkerton",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199195394860": {
+        "alias": "jennyj",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199196189243": {
+        "alias": "ido",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199205595325": {
+        "alias": "sachaj",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199211175744": {
+        "alias": "gautam",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199215769499": {
+        "alias": "****_publisher_01",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561199218896765": {
+        "alias": "odina",
+        "sources": [
+            "valve-badge",
+            "valve-news"
+        ]
+    },
+    "76561199220322892": {
+        "alias": "IronMontilyet",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199257651573": {
+        "alias": "marcw_*****",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199273762413": {
+        "alias": "csham",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199333946732": {
+        "alias": "Kintaro",
+        "sources": [
+            "valve-group",
+            "valve-employees",
+            "rijin"
+        ]
+    },
+    "76561199354784532": {
+        "alias": "WoWS-chan",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199370270521": {
+        "alias": "flynnch",
+        "sources": [
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199388117500": {
+        "alias": "ThunderfulGemma | Community",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199390048982": {
+        "alias": "robinh",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199392211477": {
+        "alias": "Galatians 4:16",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561199476720737": {
+        "alias": "Dota*****MM",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199491832094": {
+        "alias": "Drake \"The Ashen Dragon\"",
+        "sources": [
+            "community-mods"
+        ]
+    },
+    "76561199499120513": {
+        "alias": "Sam P",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561199524745654": {
+        "alias": "ropo3K @bandit",
+        "sources": [
+            "valve-employees"
+        ]
+    },
+    "76561199526219225": {
+        "alias": "jo",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199544394428": {
+        "alias": "Joshua Ashton",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199545228972": {
+        "alias": "mystery *******",
+        "sources": [
+            "valve-badge",
+            "valve-news"
+        ]
+    },
+    "76561199547417290": {
+        "alias": "eugenep",
+        "sources": [
+            "valve-news"
+        ]
+    },
+    "76561199557784411": {
+        "alias": "fredr",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199571358539": {
+        "alias": "tomd",
+        "sources": [
+            "valve-badge",
+            "valve-news"
+        ]
+    },
+    "76561199571838040": {
+        "alias": "charlesl",
+        "sources": [
+            "valve-badge",
+            "valve-employees"
+        ]
+    },
+    "76561199641379476": {
+        "alias": "lostgoat_*****",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561199645459589": {
+        "alias": "alee",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561199674656236": {
+        "alias": "karenc",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561199690380138": {
+        "alias": "tomsl",
+        "sources": [
+            "valve-badge",
+            "valve-news",
+            "valve-employees"
+        ]
+    },
+    "76561199862449815": {
+        "alias": "Logen",
+        "sources": [
+            "valve-badge"
+        ]
+    },
+    "76561199873499886": {
+        "alias": "pkasting",
+        "sources": [
+            "valve-badge"
+        ]
+    }
+}
