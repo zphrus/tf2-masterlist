@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-20 02:01:23",
-        "title": "vorobey-hackerpolice - 2026-12-20 02:01:23",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-20 11:43:00",
+        "title": "vorobey-hackerpolice - 2026-12-20 11:43:00",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -5186,6 +5186,18 @@
             ],
             "last_seen": {
                 "time": 1797695354
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1931994541]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1584134440144339004"
+            ],
+            "last_seen": {
+                "time": 1797759014
             }
         },
         {
@@ -24145,6 +24157,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:743162266]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1584039971050754289"
+            ],
+            "last_seen": {
+                "time": 1797748734
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1025197700]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1121780046928023613/1222574285760102491"
@@ -32196,7 +32220,7 @@
                 "https://discord.com/channels/354645865773924352/1569801114021535854"
             ],
             "last_seen": {
-                "time": 1794353830
+                "time": 1797724800
             }
         },
         {
@@ -84502,7 +84526,7 @@
                 "https://discord.com/channels/354645865773924352/1583395865916088411"
             ],
             "last_seen": {
-                "time": 1797590890
+                "time": 1797724800
             }
         },
         {
